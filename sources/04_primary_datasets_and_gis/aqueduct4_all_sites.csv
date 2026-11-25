@@ -1,0 +1,8 @@
+﻿site,name_1,subbasins,bws_mean,bwd_mean,gtd_mean,rfr_mean,rfr_max,drr_mean,ucw_mean,cep_mean,phys_qty_mean,phys_qual_mean,reg_rep_mean,overall_tot_mean
+Bursa_Nilufer,Bursa,11,3.37,2.1,1.07,2.86,4.01,2.83,2.06,3.34,3.83,2.4,1.63,2.92
+Corlu_Ergene,Tekirdag,6,2.08,1.25,,0.81,1.54,3.41,2.06,3.3,2.77,2.38,1.67,2.21
+Eskisehir_OSB,Eskisehir,9,2.7,2.28,1.07,2.04,3.02,3.12,2.06,2.39,3.15,1.96,2.01,2.74
+Gebze_Kocaeli,Kocaeli,6,1.55,1.04,,2.52,3.72,2.87,2.06,3.73,2.53,2.58,1.64,2.02
+Kayseri_OSB,Kayseri,7,4.48,3.53,1.07,1.66,4.05,3.15,2.06,2.53,4.11,2.03,2.02,3.48
+Manisa_OSB,Manisa,5,4.16,3.01,1.07,1.6,3.3,3.0,2.06,3.21,4.0,2.33,1.83,3.25
+Sakarya_Arifiye,Sakarya,10,1.05,0.9,,2.5,3.72,2.9,2.06,2.56,2.38,2.04,1.86,1.75

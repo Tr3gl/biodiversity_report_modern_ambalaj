@@ -1,0 +1,5 @@
+﻿run,coastal_buffer_m,species,iucn_category,class,order,records,min_dist_outfall_km,land_coast_records
+Marmara_TEDDDAS_sea100m,100,Puffinus yelkouan,VU,Aves,Procellariiformes,1,27.4851644688159,0
+Marmara_TEDDDAS_sea100m,100,Limosa limosa,NT,Aves,Charadriiformes,1,29.73925072414435,0
+Marmara_TEDDDAS_sea500m,500,Puffinus yelkouan,VU,Aves,Procellariiformes,1,27.4851644688159,0
+Marmara_TEDDDAS_sea500m,500,Limosa limosa,NT,Aves,Charadriiformes,1,29.73925072414435,0

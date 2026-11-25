@@ -1,0 +1,214 @@
+[
+  {
+    "region": "Sakarya_Arifiye",
+    "description": "Modern Ambalaj Sakarya (Arifiye, 1. OSB) — Lower Sakarya & Sapanca Corridor",
+    "center_lat": 40.7145,
+    "center_lon": 30.3805,
+    "total_occurrences": 51641,
+    "core_15km_occurrences": 10468,
+    "basis_of_record": {
+      "HUMAN_OBSERVATION": 48039,
+      "MACHINE_OBSERVATION": 1811,
+      "PRESERVED_SPECIMEN": 959,
+      "OCCURRENCE": 356,
+      "MATERIAL_SAMPLE": 242,
+      "MATERIAL_CITATION": 223,
+      "LIVING_SPECIMEN": 7,
+      "FOSSIL_SPECIMEN": 2,
+      "OBSERVATION": 2
+    },
+    "iucn_record_counts": {
+      "LC": 39919,
+      "NE": 10266,
+      "VU": 748,
+      "NT": 423,
+      "EN": 97,
+      "DD": 39,
+      "CR": 10
+    },
+    "guild_counts": {
+      "Plants": {
+        "records": 3255,
+        "top_species_found": 120
+      },
+      "Freshwater_Fishes": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Amphibians": {
+        "records": 111,
+        "top_species_found": 11
+      },
+      "Reptiles": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Odonata": {
+        "records": 252,
+        "top_species_found": 39
+      },
+      "Mammals": {
+        "records": 148,
+        "top_species_found": 25
+      }
+    },
+    "preserved_specimen_species_count": 150
+  },
+  {
+    "region": "Corlu_Ergene_Basin",
+    "description": "Modern Ambalaj Corlu & Modern Karton (Ergene 2 OSB, Ulas-Esenler) — Ergene River Basin",
+    "center_lat": 41.238,
+    "center_lon": 27.685,
+    "total_occurrences": 18852,
+    "core_15km_occurrences": 1249,
+    "basis_of_record": {
+      "HUMAN_OBSERVATION": 17036,
+      "MACHINE_OBSERVATION": 823,
+      "OCCURRENCE": 459,
+      "PRESERVED_SPECIMEN": 412,
+      "MATERIAL_CITATION": 71,
+      "MATERIAL_SAMPLE": 40,
+      "OBSERVATION": 8,
+      "LIVING_SPECIMEN": 3
+    },
+    "iucn_record_counts": {
+      "LC": 14564,
+      "NE": 3677,
+      "VU": 435,
+      "NT": 119,
+      "DD": 39,
+      "EN": 10
+    },
+    "guild_counts": {
+      "Plants": {
+        "records": 1043,
+        "top_species_found": 120
+      },
+      "Freshwater_Fishes": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Amphibians": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Reptiles": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Odonata": {
+        "records": 218,
+        "top_species_found": 39
+      },
+      "Mammals": {
+        "records": 0,
+        "top_species_found": 0
+      }
+    },
+    "preserved_specimen_species_count": 125
+  },
+  {
+    "region": "Zonguldak_Muslu_PM6",
+    "description": "Modern Karton PM6 Upstream Node (Kilimli/Muslu, Zonguldak) — Western Black Sea Coast",
+    "center_lat": 41.5245,
+    "center_lon": 31.902,
+    "total_occurrences": 23302,
+    "core_15km_occurrences": 12322,
+    "basis_of_record": {
+      "HUMAN_OBSERVATION": 22665,
+      "OCCURRENCE": 301,
+      "PRESERVED_SPECIMEN": 168,
+      "MATERIAL_CITATION": 86,
+      "MATERIAL_SAMPLE": 50,
+      "LIVING_SPECIMEN": 27,
+      "MACHINE_OBSERVATION": 5
+    },
+    "iucn_record_counts": {
+      "LC": 19229,
+      "NE": 3500,
+      "VU": 314,
+      "NT": 235,
+      "DD": 7,
+      "EN": 7
+    },
+    "guild_counts": {
+      "Plants": {
+        "records": 536,
+        "top_species_found": 120
+      },
+      "Freshwater_Fishes": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Amphibians": {
+        "records": 13,
+        "top_species_found": 4
+      },
+      "Reptiles": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Odonata": {
+        "records": 32,
+        "top_species_found": 16
+      },
+      "Mammals": {
+        "records": 0,
+        "top_species_found": 0
+      }
+    },
+    "preserved_specimen_species_count": 116
+  },
+  {
+    "region": "Marmara_TEDDDAS_Outfall",
+    "description": "Sea of Marmara Deep-Sea Discharge Receptor (Marmaraereglisi TEDDDAS Outfall, 40-47m depth)",
+    "center_lat": 40.955,
+    "center_lon": 27.94,
+    "total_occurrences": 3265,
+    "core_15km_occurrences": 1331,
+    "basis_of_record": {
+      "HUMAN_OBSERVATION": 2624,
+      "OCCURRENCE": 363,
+      "PRESERVED_SPECIMEN": 179,
+      "MACHINE_OBSERVATION": 34,
+      "MATERIAL_SAMPLE": 33,
+      "MATERIAL_CITATION": 27,
+      "LIVING_SPECIMEN": 4,
+      "OBSERVATION": 1
+    },
+    "iucn_record_counts": {
+      "NE": 1858,
+      "LC": 1334,
+      "VU": 32,
+      "NT": 7,
+      "DD": 6
+    },
+    "guild_counts": {
+      "Plants": {
+        "records": 369,
+        "top_species_found": 120
+      },
+      "Freshwater_Fishes": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Amphibians": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Reptiles": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Odonata": {
+        "records": 0,
+        "top_species_found": 0
+      },
+      "Mammals": {
+        "records": 16,
+        "top_species_found": 5
+      }
+    },
+    "preserved_specimen_species_count": 109
+  }
+]

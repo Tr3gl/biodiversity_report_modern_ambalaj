@@ -1,0 +1,6 @@
+﻿region,species,turkish_common_name,guild,gbif_records_in_region,min_distance_km,nearest_ring,latest_year
+Corlu_Ergene_Basin,Trachemys scripta,Kırmızı yanaklı su kaplumbağası (Red-eared slider),Aquatic/Reptile,1,19.95,15-30 km (Sub-basin),2020
+Marmara_TEDDDAS_Outfall,Lepomis gibbosus,Güneş levreği (Pumpkinseed),Aquatic/Fish,2,10.26,5-15 km (Riparian/Buffer),2020
+Sakarya_Arifiye,Halyomorpha halys,Kahverengi kokarca (Brown marmorated stink bug),Terrestrial/Insect,35,5.16,5-15 km (Riparian/Buffer),2026
+Sakarya_Arifiye,Phytolacca americana,Şekerci boyası (American pokeweed),Terrestrial/Plant,34,4.11,0-5 km (Core OSB),2026
+Sakarya_Arifiye,Acer negundo,Dişbudak yapraklı akçaağaç (Boxelder),Riparian/Plant,9,7.13,5-15 km (Riparian/Buffer),2023

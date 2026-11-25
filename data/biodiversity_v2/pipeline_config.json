@@ -1,0 +1,121 @@
+{
+  "version": "2.0",
+  "year_range": "2000,2026",
+  "max_exact_uncertainty_m": 5000,
+  "allowed_basis_of_record": [
+    "HUMAN_OBSERVATION",
+    "OBSERVATION",
+    "PRESERVED_SPECIMEN",
+    "MACHINE_OBSERVATION",
+    "MATERIAL_SAMPLE"
+  ],
+  "griis_turkiye_dataset_key": "acaa145f-7944-4bc8-a4cc-4e3410c41e99",
+  "ne_10m_land_url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_land.geojson",
+  "terrestrial_sites": {
+    "Sakarya_Arifiye": {
+      "label": "Sakarya / Arifiye",
+      "bioregion": "Euro-Siberian (Euxine)",
+      "lat": 40.7145,
+      "lon": 30.3805,
+      "dkmp_endemic_flora": 80,
+      "dkmp_endemic_label": "72-88 (5.44%)"
+    },
+    "Corlu_Ergene": {
+      "label": "Corlu / Ulas (Ergene)",
+      "bioregion": "Euro-Siberian (Thrace)",
+      "lat": 41.238,
+      "lon": 27.685,
+      "dkmp_endemic_flora": 11,
+      "dkmp_endemic_label": "11 (~1.0%)"
+    },
+    "Eskisehir_OSB": {
+      "label": "Eskisehir (75. Yil OSB)",
+      "bioregion": "Irano-Turanian",
+      "lat": 39.739,
+      "lon": 30.655,
+      "dkmp_endemic_flora": 221,
+      "dkmp_endemic_label": "221 (16.1%)"
+    },
+    "Manisa_OSB": {
+      "label": "Manisa (Manisa OSB)",
+      "bioregion": "Mediterranean",
+      "lat": 38.6165,
+      "lon": 27.365,
+      "dkmp_endemic_flora": 124,
+      "dkmp_endemic_label": "124 (Spil 78-120+)"
+    }
+  },
+  "marmara_outfall": {
+    "label": "Marmara Sea — TEDDDAS Outfall (~4.5 km offshore)",
+    "lat": 40.98,
+    "lon": 28.005,
+    "radius_km": 30,
+    "coastal_buffers_m": [
+      100,
+      500
+    ],
+    "note": "Bathymetry-verified ~4.5 km offshore Sultankoy/Marmaraereglisi (~48-51 m depth via EMODnet; exact EIA diffuser coordinates are not publicly disclosed)."
+  },
+  "marine_phyla_all": [
+    "Bacillariophyta",
+    "Brachiopoda",
+    "Bryozoa",
+    "Chaetognatha",
+    "Cnidaria",
+    "Ctenophora",
+    "Echinodermata",
+    "Haptophyta",
+    "Myzozoa",
+    "Ochrophyta",
+    "Phoronida",
+    "Porifera",
+    "Rhodophyta",
+    "Sipuncula",
+    "Tunicata"
+  ],
+  "marine_classes_all": [
+    "Actinopterygii",
+    "Anthozoa",
+    "Ascidiacea",
+    "Asteroidea",
+    "Bivalvia",
+    "Cephalopoda",
+    "Chondrichthyes",
+    "Echinoidea",
+    "Elasmobranchii",
+    "Florideophyceae",
+    "Holothuroidea",
+    "Hydrozoa",
+    "Malacostraca",
+    "Ophiuroidea",
+    "Phaeophyceae",
+    "Polychaeta",
+    "Scyphozoa",
+    "Teleostei"
+  ],
+  "marine_coastal_bird_orders": [
+    "Charadriiformes",
+    "Gaviiformes",
+    "Pelecaniformes",
+    "Podicipediformes",
+    "Procellariiformes",
+    "Suliformes"
+  ],
+  "marine_mammal_families": [
+    "Balaenopteridae",
+    "Delphinidae",
+    "Phocidae",
+    "Phocoenidae",
+    "Ziphiidae"
+  ],
+  "obis_micro_paleo_phyla": [
+    "Foraminifera",
+    "Radiozoa"
+  ],
+  "obis_micro_paleo_classes": [
+    "Globothalamea",
+    "Nodosariata",
+    "Ostracoda",
+    "Tubothalamea"
+  ]
+}

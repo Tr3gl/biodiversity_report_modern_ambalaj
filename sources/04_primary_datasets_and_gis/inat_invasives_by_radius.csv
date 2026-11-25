@@ -1,0 +1,316 @@
+﻿region,species,iconic_group,common_name,min_radius_detected_km,count_15km,count_30km,count_50km,count_80km
+Corlu_Ergene,Felis catus,Mammalia,Domestic Cat,15,1,4,32,114
+Corlu_Ergene,Canis familiaris,Mammalia,Domestic Dog,15,1,3,7,33
+Corlu_Ergene,Oxalis corniculata,Plantae,Creeping Woodsorrel,15,2,4,5,21
+Corlu_Ergene,Podarcis siculus,Reptilia,Italian Wall Lizard,15,1,3,4,17
+Corlu_Ergene,Anas platyrhynchos,Aves,Mallard,15,2,3,3,5
+Corlu_Ergene,Nezara viridula,Insecta,Southern Green Stink Bug,15,1,2,3,15
+Corlu_Ergene,Oenothera speciosa,Plantae,Pinkladies,15,1,2,2,5
+Corlu_Ergene,Ilex aquifolium,Plantae,European holly,15,1,1,1,2
+Corlu_Ergene,Ricinus communis,Plantae,castor bean,15,1,1,1,1
+Corlu_Ergene,Papaver somniferum,Plantae,opium poppy,15,1,1,1,2
+Corlu_Ergene,Ceratitis capitata,Insecta,Mediterranean Fruit Fly,15,1,1,1,2
+Corlu_Ergene,Zelus renardii,Insecta,Leafhopper Assassin Bug,30,0,3,6,35
+Corlu_Ergene,Oxalis articulata,Plantae,pink-sorrel,30,0,2,6,12
+Corlu_Ergene,Harmonia axyridis,Insecta,Asian Lady Beetle,30,0,2,5,28
+Corlu_Ergene,Pholcus phalangioides,Arachnida,Long-bodied Cellar Spider,30,0,3,3,3
+Corlu_Ergene,Leptoglossus occidentalis,Insecta,Western Conifer Seed Bug,30,0,2,3,3
+Corlu_Ergene,Lepomis gibbosus,Actinopterygii,Pumpkinseed,30,0,2,2,2
+Corlu_Ergene,Albizia julibrissin,Plantae,Persian silk tree,30,0,1,2,3
+Corlu_Ergene,Lantana camara,Plantae,common lantana,30,0,1,2,2
+Corlu_Ergene,Xanthium strumarium,Plantae,rough cocklebur,30,0,1,2,4
+Corlu_Ergene,Helianthus annuus,Plantae,Common Sunflower,30,0,1,2,5
+Corlu_Ergene,Amaranthus retroflexus,Plantae,Redroot Amaranth,30,0,1,2,7
+Corlu_Ergene,Numida meleagris,Aves,Helmeted Guineafowl,30,0,1,1,2
+Corlu_Ergene,Trachemys scripta,Reptilia,Pond Slider,30,0,1,1,7
+Corlu_Ergene,Acer negundo,Plantae,box elder,30,0,1,1,5
+Corlu_Ergene,Antirrhinum majus,Plantae,Snapdragon,30,0,1,1,2
+Corlu_Ergene,Commelina communis,Plantae,Asiatic dayflower,30,0,1,1,1
+Corlu_Ergene,Gleditsia triacanthos,Plantae,honey locust,30,0,1,1,4
+Corlu_Ergene,Cymbalaria muralis,Plantae,Ivy-leaved toadflax,30,0,1,1,3
+Corlu_Ergene,Datura stramonium,Plantae,jimsonweed,30,0,1,1,9
+Corlu_Ergene,Salix babylonica,Plantae,weeping willow,30,0,1,1,2
+Corlu_Ergene,Abutilon theophrasti,Plantae,velvetleaf,30,0,1,1,1
+Corlu_Ergene,Aedes albopictus,Insecta,Asian Tiger Mosquito,30,0,1,1,7
+Corlu_Ergene,Cortaderia selloana,Plantae,Pampas Grass,30,0,1,1,1
+Corlu_Ergene,Alopochen aegyptiaca,Aves,Egyptian Goose,30,0,1,1,1
+Corlu_Ergene,Calendula officinalis,Plantae,pot marigold,30,0,1,1,1
+Corlu_Ergene,Rosa multiflora,Plantae,multiflora rose,30,0,1,1,1
+Corlu_Ergene,Pinus pinaster,Plantae,maritime pine,30,0,1,1,1
+Corlu_Ergene,Corythucha arcuata,Insecta,oak lace bug,30,0,1,1,6
+Corlu_Ergene,Cenchrus longisetus,Plantae,feathertop,30,0,1,1,1
+Corlu_Ergene,Mus musculus,Mammalia,House Mouse,50,0,0,4,4
+Corlu_Ergene,Phytolacca americana,Plantae,American pokeweed,50,0,0,2,5
+Corlu_Ergene,Mirabilis jalapa,Plantae,marvel of Peru,50,0,0,2,4
+Corlu_Ergene,Erigeron canadensis,Plantae,horseweed,50,0,0,2,9
+Corlu_Ergene,Myocastor coypus,Mammalia,Coypu,50,0,0,1,2
+Corlu_Ergene,Rattus rattus,Mammalia,Black Rat,50,0,0,1,1
+Corlu_Ergene,Ipomoea purpurea,Plantae,common morning-glory,50,0,0,1,2
+Corlu_Ergene,Cotoneaster horizontalis,Plantae,Wall cotoneaster,50,0,0,1,1
+Corlu_Ergene,Robinia pseudoacacia,Plantae,black locust,50,0,0,1,10
+Corlu_Ergene,Ailanthus altissima,Plantae,tree-of-heaven,50,0,0,1,3
+Corlu_Ergene,Amaranthus albus,Plantae,prostrate pigweed,50,0,0,1,1
+Corlu_Ergene,Xanthium spinosum,Plantae,spiny cocklebur,50,0,0,1,4
+Corlu_Ergene,Chenopodium album,Plantae,Common Lambsquarters,50,0,0,1,3
+Corlu_Ergene,Lupinus polyphyllus,Plantae,Large-leaved lupine,50,0,0,1,1
+Corlu_Ergene,Rumex salicifolius,Plantae,willow dock,50,0,0,1,3
+Corlu_Ergene,Prunus amygdalus,Plantae,Almond,50,0,0,1,2
+Corlu_Ergene,Ligustrum lucidum,Plantae,tree privet,50,0,0,1,2
+Corlu_Ergene,Ludwigia repens,Plantae,Creeping Primrose-willow,50,0,0,1,1
+Corlu_Ergene,Washingtonia robusta,Plantae,Mexican Fan Palm,50,0,0,1,1
+Corlu_Ergene,Asterias rubens,Animalia,Common Sea Star,50,0,0,1,5
+Corlu_Ergene,Prunus armeniaca,Plantae,apricot,50,0,0,1,2
+Corlu_Ergene,Senna corymbosa,Plantae,Argentine Senna,50,0,0,1,1
+Corlu_Ergene,Solanum pseudocapsicum,Plantae,Jerusalem cherry,50,0,0,1,1
+Corlu_Ergene,Yucca gloriosa,Plantae,moundlily yucca,50,0,0,1,1
+Corlu_Ergene,Ruditapes philippinarum,Mollusca,Japanese Littleneck,50,0,0,1,1
+Corlu_Ergene,Xanthium orientale,Plantae,common cocklebur,50,0,0,1,3
+Corlu_Ergene,Amaranthus deflexus,Plantae,Prostrate Amaranth,80,0,0,0,22
+Corlu_Ergene,Orosanga japonica,Insecta,,80,0,0,0,19
+Corlu_Ergene,Erigeron bonariensis,Plantae,Flax-leaved Horseweed,80,0,0,0,11
+Corlu_Ergene,Rapana venosa,Mollusca,Veined Rapa Whelk,80,0,0,0,11
+Corlu_Ergene,Metcalfa pruinosa,Insecta,Citrus Flatid Planthopper,80,0,0,0,9
+Corlu_Ergene,Alcea rosea,Plantae,Hollyhock,80,0,0,0,7
+Corlu_Ergene,Erigeron sumatrensis,Plantae,tropical horseweed,80,0,0,0,7
+Corlu_Ergene,Diplocarpon rosae,Fungi,Rose Black Spot,80,0,0,0,7
+Corlu_Ergene,Symphyotrichum subulatum,Plantae,annual saltmarsh aster,80,0,0,0,4
+Corlu_Ergene,Symphyotrichum squamatum,Plantae,saltmarsh aster,80,0,0,0,4
+Corlu_Ergene,Euphorbia serpens,Plantae,Matted Sandmat,80,0,0,0,4
+Corlu_Ergene,Leptinotarsa decemlineata,Insecta,Colorado Potato Beetle,80,0,0,0,3
+Corlu_Ergene,Parasteatoda tepidariorum,Arachnida,Common House Spider,80,0,0,0,3
+Corlu_Ergene,Hyphantria cunea,Insecta,Fall Webworm Moth,80,0,0,0,3
+Corlu_Ergene,Perillus bioculatus,Insecta,Two-spotted Stink Bug,80,0,0,0,3
+Corlu_Ergene,Xylotrechus smei,Insecta,,80,0,0,0,3
+Corlu_Ergene,Morus alba,Plantae,white mulberry,80,0,0,0,2
+Corlu_Ergene,Amaranthus viridis,Plantae,green amaranth,80,0,0,0,2
+Corlu_Ergene,Lonicera japonica,Plantae,Japanese honeysuckle,80,0,0,0,2
+Corlu_Ergene,Lycium barbarum,Plantae,matrimony vine,80,0,0,0,2
+Corlu_Ergene,Aesculus hippocastanum,Plantae,horse-chestnut,80,0,0,0,2
+Corlu_Ergene,Rhynchophorus ferrugineus,Insecta,Red Palm Weevil,80,0,0,0,2
+Corlu_Ergene,Lavandula angustifolia,Plantae,Common Lavender,80,0,0,0,2
+Corlu_Ergene,Mnemiopsis leidyi,Animalia,Sea Walnut,80,0,0,0,2
+Corlu_Ergene,Stictocephala bisonia,Insecta,Buffalo Treehopper,80,0,0,0,2
+Corlu_Ergene,Phasianus colchicus,Aves,Ring-necked Pheasant,80,0,0,0,1
+Corlu_Ergene,Psittacula krameri,Aves,Rose-ringed Parakeet,80,0,0,0,1
+Corlu_Ergene,Rattus norvegicus,Mammalia,Brown Rat,80,0,0,0,1
+Corlu_Ergene,Opuntia humifusa,Plantae,low pricklypear,80,0,0,0,1
+Corlu_Ergene,Eschscholzia californica,Plantae,California poppy,80,0,0,0,1
+Corlu_Ergene,Zea mays,Plantae,Maize,80,0,0,0,1
+Corlu_Ergene,Quercus rubra,Plantae,northern red oak,80,0,0,0,1
+Corlu_Ergene,Parthenocissus quinquefolia,Plantae,Virginia creeper,80,0,0,0,1
+Corlu_Ergene,Bidens frondosa,Plantae,Devil's Beggarticks,80,0,0,0,1
+Corlu_Ergene,Solanum lycopersicum,Plantae,tomato,80,0,0,0,1
+Corlu_Ergene,Laburnum anagyroides,Plantae,Common Laburnum,80,0,0,0,1
+Corlu_Ergene,Lunaria annua,Plantae,Annual Honesty,80,0,0,0,1
+Corlu_Ergene,Azolla filiculoides,Plantae,water fern,80,0,0,0,1
+Corlu_Ergene,Euphorbia maculata,Plantae,Spotted spurge,80,0,0,0,1
+Corlu_Ergene,Drosanthemum floribundum,Plantae,Pale dewplant,80,0,0,0,1
+Corlu_Ergene,Lepidium didymum,Plantae,Lesser swine-cress,80,0,0,0,1
+Corlu_Ergene,Abies concolor,Plantae,white fir,80,0,0,0,1
+Corlu_Ergene,Dichondra micrantha,Plantae,Asian ponysfoot,80,0,0,0,1
+Corlu_Ergene,Eclipta prostrata,Plantae,False Daisy,80,0,0,0,1
+Corlu_Ergene,Erigeron annuus,Plantae,annual fleabane,80,0,0,0,1
+Corlu_Ergene,Solanum elaeagnifolium,Plantae,silverleaf nightshade,80,0,0,0,1
+Corlu_Ergene,Halyomorpha halys,Insecta,Brown Marmorated Stink Bug,80,0,0,0,1
+Corlu_Ergene,Diospyros kaki,Plantae,Japanese Persimmon,80,0,0,0,1
+Corlu_Ergene,Lactuca sativa,Plantae,lettuce,80,0,0,0,1
+Corlu_Ergene,Capra hircus,Mammalia,Domestic Goat,80,0,0,0,1
+Corlu_Ergene,Plexippus paykulli,Arachnida,Pantropical Jumping Spider,80,0,0,0,1
+Corlu_Ergene,Hibiscus syriacus,Plantae,common hibiscus,80,0,0,0,1
+Corlu_Ergene,Morus nigra,Plantae,black mulberry,80,0,0,0,1
+Corlu_Ergene,Parthenocissus tricuspidata,Plantae,Japanese creeper,80,0,0,0,1
+Corlu_Ergene,Sedum palmeri,Plantae,Palmer's Sedum,80,0,0,0,1
+Corlu_Ergene,Euryops pectinatus,Plantae,grey-leaved euryops,80,0,0,0,1
+Corlu_Ergene,Carassius gibelio,Actinopterygii,Prussian Carp,80,0,0,0,1
+Corlu_Ergene,Arion,Mollusca,ater-group Arion Slugs,80,0,0,0,1
+Sakarya_Arifiye,Harmonia axyridis,Insecta,Asian Lady Beetle,15,27,45,59,68
+Sakarya_Arifiye,Halyomorpha halys,Insecta,Brown Marmorated Stink Bug,15,10,47,59,64
+Sakarya_Arifiye,Felis catus,Mammalia,Domestic Cat,15,9,18,34,54
+Sakarya_Arifiye,Phytolacca americana,Plantae,American pokeweed,15,5,23,28,41
+Sakarya_Arifiye,Podarcis siculus,Reptilia,Italian Wall Lizard,15,8,19,26,47
+Sakarya_Arifiye,Nezara viridula,Insecta,Southern Green Stink Bug,15,7,19,24,24
+Sakarya_Arifiye,Zelus renardii,Insecta,Leafhopper Assassin Bug,15,9,12,18,26
+Sakarya_Arifiye,Trachemys scripta,Reptilia,Pond Slider,15,7,15,16,20
+Sakarya_Arifiye,Metcalfa pruinosa,Insecta,Citrus Flatid Planthopper,15,5,10,14,15
+Sakarya_Arifiye,Oxalis articulata,Plantae,pink-sorrel,15,4,7,11,19
+Sakarya_Arifiye,Alcea rosea,Plantae,Hollyhock,15,1,6,11,18
+Sakarya_Arifiye,Leptoglossus occidentalis,Insecta,Western Conifer Seed Bug,15,4,7,10,16
+Sakarya_Arifiye,Canis familiaris,Mammalia,Domestic Dog,15,3,4,8,16
+Sakarya_Arifiye,Hyphantria cunea,Insecta,Fall Webworm Moth,15,1,4,8,10
+Sakarya_Arifiye,Corythucha arcuata,Insecta,oak lace bug,15,1,6,8,11
+Sakarya_Arifiye,Oxalis corniculata,Plantae,Creeping Woodsorrel,15,2,6,7,8
+Sakarya_Arifiye,Datura stramonium,Plantae,jimsonweed,15,3,5,6,9
+Sakarya_Arifiye,Arion,Mollusca,ater-group Arion Slugs,15,3,5,5,6
+Sakarya_Arifiye,Cairina moschata,Aves,Muscovy Duck,15,2,4,5,9
+Sakarya_Arifiye,Anoplophora chinensis,Insecta,Citrus Longhorn Beetle,15,2,2,4,4
+Sakarya_Arifiye,Xanthium strumarium,Plantae,rough cocklebur,15,1,4,4,6
+Sakarya_Arifiye,Calendula officinalis,Plantae,pot marigold,15,1,3,4,8
+Sakarya_Arifiye,Hermetia illucens,Insecta,Black Soldier Fly,15,1,2,4,4
+Sakarya_Arifiye,Gallus gallus,Aves,Red Junglefowl,15,2,2,3,4
+Sakarya_Arifiye,Chenopodium album,Plantae,Common Lambsquarters,15,1,1,3,5
+Sakarya_Arifiye,Corythucha ciliata,Insecta,Eastern Sycamore Lace Bug,15,2,2,2,3
+Sakarya_Arifiye,Sceliphron curvatum,Insecta,Asian Mud-dauber Wasp,15,2,2,2,2
+Sakarya_Arifiye,Orosanga japonica,Insecta,,15,2,2,2,3
+Sakarya_Arifiye,Diospyros kaki,Plantae,Japanese Persimmon,15,1,1,2,4
+Sakarya_Arifiye,Oenothera lindheimeri,Plantae,clockweed,15,1,1,2,2
+Sakarya_Arifiye,Solanum lycopersicum,Plantae,tomato,15,1,1,1,2
+Sakarya_Arifiye,Morus rubra,Plantae,red mulberry,15,1,1,1,1
+Sakarya_Arifiye,Senecio inaequidens,Plantae,Narrow-leaved Ragwort,15,1,1,1,1
+Sakarya_Arifiye,Morus alba,Plantae,white mulberry,15,1,1,1,2
+Sakarya_Arifiye,Helianthus annuus,Plantae,Common Sunflower,15,1,1,1,1
+Sakarya_Arifiye,Salix babylonica,Plantae,weeping willow,15,1,1,1,1
+Sakarya_Arifiye,Monomorium pharaonis,Insecta,Pharaoh Ant,15,1,1,1,1
+Sakarya_Arifiye,Amaranthus caudatus,Plantae,Love-lies-bleeding,15,1,1,1,1
+Sakarya_Arifiye,Eclipta prostrata,Plantae,False Daisy,15,1,1,1,1
+Sakarya_Arifiye,Aesculus hippocastanum,Plantae,horse-chestnut,15,1,1,1,1
+Sakarya_Arifiye,Kerria japonica,Plantae,Japanese Kerria,15,1,1,1,1
+Sakarya_Arifiye,Spiraea japonica,Plantae,Japanese Spirea,15,1,1,1,1
+Sakarya_Arifiye,Equus asinus,Mammalia,Donkey,15,1,1,1,1
+Sakarya_Arifiye,Photinia serratifolia,Plantae,Chinese Photinia,15,1,1,1,1
+Sakarya_Arifiye,Helianthus tuberosus,Plantae,Jerusalem artichoke,30,0,6,6,7
+Sakarya_Arifiye,Parasteatoda tepidariorum,Arachnida,Common House Spider,30,0,5,6,8
+Sakarya_Arifiye,Erigeron sumatrensis,Plantae,tropical horseweed,30,0,3,6,6
+Sakarya_Arifiye,Robinia pseudoacacia,Plantae,black locust,30,0,3,4,7
+Sakarya_Arifiye,Prunus persica,Plantae,Peach,30,0,2,4,5
+Sakarya_Arifiye,Cydalima perspectalis,Insecta,Box Tree Moth,30,0,1,4,4
+Sakarya_Arifiye,Erigeron bonariensis,Plantae,Flax-leaved Horseweed,30,0,3,3,3
+Sakarya_Arifiye,Cortaderia selloana,Plantae,Pampas Grass,30,0,2,3,3
+Sakarya_Arifiye,Deroceras reticulatum,Mollusca,Milky Slug,30,0,1,3,3
+Sakarya_Arifiye,Parthenocissus quinquefolia,Plantae,Virginia creeper,30,0,2,2,3
+Sakarya_Arifiye,Commelina communis,Plantae,Asiatic dayflower,30,0,2,2,2
+Sakarya_Arifiye,Ilex aquifolium,Plantae,European holly,30,0,2,2,3
+Sakarya_Arifiye,Pyracantha angustifolia,Plantae,Narrowleaf Firethorn,30,0,2,2,3
+Sakarya_Arifiye,Lemna minuta,Plantae,Least Duckweed,30,0,2,2,2
+Sakarya_Arifiye,Erigeron canadensis,Plantae,horseweed,30,0,2,2,4
+Sakarya_Arifiye,Euonymus japonicus,Plantae,Japanese spindle tree,30,0,2,2,2
+Sakarya_Arifiye,Xanthium orientale,Plantae,common cocklebur,30,0,2,2,2
+Sakarya_Arifiye,Rattus rattus,Mammalia,Black Rat,30,0,1,2,2
+Sakarya_Arifiye,Carpobrotus edulis,Plantae,sea fig,30,0,1,2,2
+Sakarya_Arifiye,Oncorhynchus mykiss,Actinopterygii,Rainbow Trout,30,0,1,1,2
+Sakarya_Arifiye,Oenothera speciosa,Plantae,Pinkladies,30,0,1,1,1
+Sakarya_Arifiye,Lepomis gibbosus,Actinopterygii,Pumpkinseed,30,0,1,1,1
+Sakarya_Arifiye,Catalpa bignonioides,Plantae,southern catalpa,30,0,1,1,3
+Sakarya_Arifiye,Gleditsia triacanthos,Plantae,honey locust,30,0,1,1,2
+Sakarya_Arifiye,Amorpha fruticosa,Plantae,false indigo bush,30,0,1,1,1
+Sakarya_Arifiye,Berberis thunbergii,Plantae,Japanese barberry,30,0,1,1,1
+Sakarya_Arifiye,Euphorbia maculata,Plantae,Spotted spurge,30,0,1,1,1
+Sakarya_Arifiye,Oenothera glazioviana,Plantae,Large-flowered Evening-primrose,30,0,1,1,2
+Sakarya_Arifiye,Clerodendrum trichotomum,Plantae,Harlequin glorybower,30,0,1,1,1
+Sakarya_Arifiye,Prunus cerasus,Plantae,Sour Cherry,30,0,1,1,1
+Sakarya_Arifiye,Cedrus deodara,Plantae,Deodar cedar,30,0,1,1,2
+Sakarya_Arifiye,Leptinotarsa decemlineata,Insecta,Colorado Potato Beetle,30,0,1,1,1
+Sakarya_Arifiye,Clerodendrum bungei,Plantae,rose glorybower,30,0,1,1,3
+Sakarya_Arifiye,Cotoneaster coriaceus,Plantae,Late cotoneaster,30,0,1,1,4
+Sakarya_Arifiye,Lonicera ligustrina,Plantae,Boxleaf Honeysuckle,30,0,1,1,1
+Sakarya_Arifiye,Campsis × tagliabueana,Plantae,Hybrid Trumpet Vine,30,0,1,1,1
+Sakarya_Arifiye,Ailanthus altissima,Plantae,tree-of-heaven,50,0,0,2,6
+Sakarya_Arifiye,Asterias rubens,Animalia,Common Sea Star,50,0,0,2,4
+Sakarya_Arifiye,Pochazia shantungensis,Insecta,Brown Winged Plant Hopper,50,0,0,2,3
+Sakarya_Arifiye,Stictocephala bisonia,Insecta,Buffalo Treehopper,50,0,0,2,2
+Sakarya_Arifiye,Psittacula eupatria,Aves,Alexandrine Parakeet,50,0,0,1,1
+Sakarya_Arifiye,Rattus norvegicus,Mammalia,Brown Rat,50,0,0,1,1
+Sakarya_Arifiye,Acer negundo,Plantae,box elder,50,0,0,1,2
+Sakarya_Arifiye,Mirabilis jalapa,Plantae,marvel of Peru,50,0,0,1,1
+Sakarya_Arifiye,Populus deltoides,Plantae,Eastern Cottonwood,50,0,0,1,1
+Sakarya_Arifiye,Melia azedarach,Plantae,Chinaberry,50,0,0,1,4
+Sakarya_Arifiye,Aedes albopictus,Insecta,Asian Tiger Mosquito,50,0,0,1,2
+Sakarya_Arifiye,Abies concolor,Plantae,white fir,50,0,0,1,1
+Sakarya_Arifiye,Amaranthus hybridus,Plantae,Smooth Pigweed,50,0,0,1,1
+Sakarya_Arifiye,Eriobotrya japonica,Plantae,Loquat,50,0,0,1,1
+Sakarya_Arifiye,Nandina domestica,Plantae,Heavenly bamboo,50,0,0,1,1
+Sakarya_Arifiye,Robinia hispida,Plantae,Bristly locust,50,0,0,1,1
+Sakarya_Arifiye,Anas platyrhynchos × Cairina moschata,Aves,Mallard × Muscovy Duck,50,0,0,1,1
+Sakarya_Arifiye,Cenchrus longisetus,Plantae,feathertop,50,0,0,1,2
+Sakarya_Arifiye,Apostichopus japonicus,Animalia,Japanese Spiky Sea Cucumber,50,0,0,1,1
+Sakarya_Arifiye,Atergatis roseus,Animalia,rosy egg crab,50,0,0,1,1
+Sakarya_Arifiye,Opuntia humifusa,Plantae,low pricklypear,80,0,0,0,4
+Sakarya_Arifiye,Amaranthus retroflexus,Plantae,Redroot Amaranth,80,0,0,0,3
+Sakarya_Arifiye,Lantana camara,Plantae,common lantana,80,0,0,0,2
+Sakarya_Arifiye,Xanthium spinosum,Plantae,spiny cocklebur,80,0,0,0,2
+Sakarya_Arifiye,Prunus amygdalus,Plantae,Almond,80,0,0,0,2
+Sakarya_Arifiye,Lonicera japonica,Plantae,Japanese honeysuckle,80,0,0,0,2
+Sakarya_Arifiye,Carpobrotus acinaciformis,Plantae,Sally-my-handsome,80,0,0,0,2
+Sakarya_Arifiye,Zinnia elegans,Plantae,Elegant Zinnia,80,0,0,0,2
+Sakarya_Arifiye,Sedum palmeri,Plantae,Palmer's Sedum,80,0,0,0,2
+Sakarya_Arifiye,Phasianus colchicus,Aves,Ring-necked Pheasant,80,0,0,0,1
+Sakarya_Arifiye,Psittacula krameri,Aves,Rose-ringed Parakeet,80,0,0,0,1
+Sakarya_Arifiye,Opuntia stricta,Plantae,shell mound pricklypear,80,0,0,0,1
+Sakarya_Arifiye,Antirrhinum majus,Plantae,Snapdragon,80,0,0,0,1
+Sakarya_Arifiye,Salvia officinalis,Plantae,garden sage,80,0,0,0,1
+Sakarya_Arifiye,Ipomoea purpurea,Plantae,common morning-glory,80,0,0,0,1
+Sakarya_Arifiye,Ambrosia artemisiifolia,Plantae,common ragweed,80,0,0,0,1
+Sakarya_Arifiye,Ribes aureum,Plantae,golden currant,80,0,0,0,1
+Sakarya_Arifiye,Cymbalaria muralis,Plantae,Ivy-leaved toadflax,80,0,0,0,1
+Sakarya_Arifiye,Ricinus communis,Plantae,castor bean,80,0,0,0,1
+Sakarya_Arifiye,Amaranthus albus,Plantae,prostrate pigweed,80,0,0,0,1
+Sakarya_Arifiye,Ocimum basilicum,Plantae,Sweet basil,80,0,0,0,1
+Sakarya_Arifiye,Oxalis latifolia,Plantae,Garden pink-sorrel,80,0,0,0,1
+Sakarya_Arifiye,Agave americana,Plantae,American century plant,80,0,0,0,1
+Sakarya_Arifiye,Alopochen aegyptiaca,Aves,Egyptian Goose,80,0,0,0,1
+Sakarya_Arifiye,Buddleja davidii,Plantae,Butterfly bush,80,0,0,0,1
+Sakarya_Arifiye,Impatiens balfourii,Plantae,White-Pink Balsam,80,0,0,0,1
+Sakarya_Arifiye,Petroselinum crispum,Plantae,garden parsley,80,0,0,0,1
+Sakarya_Arifiye,Pinus pinaster,Plantae,maritime pine,80,0,0,0,1
+Sakarya_Arifiye,Syringa vulgaris,Plantae,common lilac,80,0,0,0,1
+Sakarya_Arifiye,Gambusia holbrooki,Actinopterygii,Eastern Mosquitofish,80,0,0,0,1
+Sakarya_Arifiye,Berberis aquifolium,Plantae,Oregon grape,80,0,0,0,1
+Sakarya_Arifiye,Canna indica,Plantae,Indian shot,80,0,0,0,1
+Sakarya_Arifiye,Yucca gloriosa,Plantae,moundlily yucca,80,0,0,0,1
+Sakarya_Arifiye,Crocosmia × crocosmiiflora,Plantae,Garden Montbretia,80,0,0,0,1
+Sakarya_Arifiye,Euphorbia prostrata,Plantae,prostrate sandmat,80,0,0,0,1
+Sakarya_Arifiye,Salicornia europaea,Plantae,Common Glasswort,80,0,0,0,1
+Sakarya_Arifiye,Equus caballus,Mammalia,Domestic Horse,80,0,0,0,1
+Sakarya_Arifiye,Euryops pectinatus,Plantae,grey-leaved euryops,80,0,0,0,1
+Sakarya_Arifiye,Rapana venosa,Mollusca,Veined Rapa Whelk,80,0,0,0,1
+Sakarya_Arifiye,Ziziphus jujuba,Plantae,Jujube,80,0,0,0,1
+Sakarya_Arifiye,Physella acuta,Mollusca,Acute Bladder Snail,80,0,0,0,1
+Sakarya_Arifiye,Malus domestica,Plantae,apple,80,0,0,0,1
+Sakarya_Arifiye,Freesia leichtlinii,Plantae,Dune Kammetjie,80,0,0,0,1
+Sakarya_Arifiye,Opuntia anahuacensis,Plantae,beach prickly pear,80,0,0,0,1
+Zonguldak_Muslu_PM6,Podarcis siculus,Reptilia,Italian Wall Lizard,15,86,86,89,91
+Zonguldak_Muslu_PM6,Felis catus,Mammalia,Domestic Cat,15,4,8,20,21
+Zonguldak_Muslu_PM6,Canis familiaris,Mammalia,Domestic Dog,15,3,4,10,11
+Zonguldak_Muslu_PM6,Nezara viridula,Insecta,Southern Green Stink Bug,15,2,2,3,3
+Zonguldak_Muslu_PM6,Rattus norvegicus,Mammalia,Brown Rat,15,1,2,2,2
+Zonguldak_Muslu_PM6,Acacia dealbata,Plantae,Silver wattle,15,1,1,1,1
+Zonguldak_Muslu_PM6,Opuntia ficus-indica,Plantae,Indian fig opuntia,15,1,1,1,1
+Zonguldak_Muslu_PM6,Canna indica,Plantae,Indian shot,15,1,1,1,1
+Zonguldak_Muslu_PM6,Sceliphron curvatum,Insecta,Asian Mud-dauber Wasp,15,1,1,1,1
+Zonguldak_Muslu_PM6,Halyomorpha halys,Insecta,Brown Marmorated Stink Bug,30,0,1,8,8
+Zonguldak_Muslu_PM6,Datura stramonium,Plantae,jimsonweed,30,0,2,2,2
+Zonguldak_Muslu_PM6,Harmonia axyridis,Insecta,Asian Lady Beetle,30,0,1,2,4
+Zonguldak_Muslu_PM6,Alcea rosea,Plantae,Hollyhock,30,0,1,2,4
+Zonguldak_Muslu_PM6,Rapana venosa,Mollusca,Veined Rapa Whelk,30,0,1,2,2
+Zonguldak_Muslu_PM6,Poicephalus senegalus,Aves,Senegal Parrot,30,0,1,1,1
+Zonguldak_Muslu_PM6,Phytolacca americana,Plantae,American pokeweed,30,0,1,1,1
+Zonguldak_Muslu_PM6,Amaranthus retroflexus,Plantae,Redroot Amaranth,30,0,1,1,2
+Zonguldak_Muslu_PM6,Euphorbia lathyris,Plantae,caper spurge,30,0,1,1,1
+Zonguldak_Muslu_PM6,Orosanga japonica,Insecta,,30,0,1,1,1
+Zonguldak_Muslu_PM6,Xylotrechus stebbingi,Insecta,,30,0,1,1,2
+Zonguldak_Muslu_PM6,Oxalis articulata,Plantae,pink-sorrel,50,0,0,2,3
+Zonguldak_Muslu_PM6,Leptoglossus occidentalis,Insecta,Western Conifer Seed Bug,50,0,0,2,6
+Zonguldak_Muslu_PM6,Calendula officinalis,Plantae,pot marigold,50,0,0,2,3
+Zonguldak_Muslu_PM6,Cuscuta campestris,Plantae,Field Dodder,50,0,0,2,2
+Zonguldak_Muslu_PM6,Zelus renardii,Insecta,Leafhopper Assassin Bug,50,0,0,2,3
+Zonguldak_Muslu_PM6,Oxalis corniculata,Plantae,Creeping Woodsorrel,50,0,0,1,1
+Zonguldak_Muslu_PM6,Robinia pseudoacacia,Plantae,black locust,50,0,0,1,1
+Zonguldak_Muslu_PM6,Aedes albopictus,Insecta,Asian Tiger Mosquito,50,0,0,1,2
+Zonguldak_Muslu_PM6,Amaranthus deflexus,Plantae,Prostrate Amaranth,50,0,0,1,2
+Zonguldak_Muslu_PM6,Aesculus hippocastanum,Plantae,horse-chestnut,50,0,0,1,2
+Zonguldak_Muslu_PM6,Leptinotarsa decemlineata,Insecta,Colorado Potato Beetle,50,0,0,1,2
+Zonguldak_Muslu_PM6,Lactuca sativa,Plantae,lettuce,50,0,0,1,1
+Zonguldak_Muslu_PM6,Spiraea japonica,Plantae,Japanese Spirea,50,0,0,1,1
+Zonguldak_Muslu_PM6,Metcalfa pruinosa,Insecta,Citrus Flatid Planthopper,50,0,0,1,1
+Zonguldak_Muslu_PM6,Prunus armeniaca,Plantae,apricot,50,0,0,1,1
+Zonguldak_Muslu_PM6,Euphorbia nutans,Plantae,nodding spurge,50,0,0,1,1
+Zonguldak_Muslu_PM6,Garella musculana,Insecta,,50,0,0,1,1
+Zonguldak_Muslu_PM6,Ilex aquifolium,Plantae,European holly,80,0,0,0,2
+Zonguldak_Muslu_PM6,Amaranthus cruentus,Plantae,Red amaranth,80,0,0,0,1
+Zonguldak_Muslu_PM6,Ambrosia artemisiifolia,Plantae,common ragweed,80,0,0,0,1
+Zonguldak_Muslu_PM6,Gleditsia triacanthos,Plantae,honey locust,80,0,0,0,1
+Zonguldak_Muslu_PM6,Ailanthus altissima,Plantae,tree-of-heaven,80,0,0,0,1
+Zonguldak_Muslu_PM6,Helianthus annuus,Plantae,Common Sunflower,80,0,0,0,1
+Zonguldak_Muslu_PM6,Cosmos bipinnatus,Plantae,garden cosmos,80,0,0,0,1
+Zonguldak_Muslu_PM6,Cedrus deodara,Plantae,Deodar cedar,80,0,0,0,1
+Zonguldak_Muslu_PM6,Berberis aquifolium,Plantae,Oregon grape,80,0,0,0,1
+Zonguldak_Muslu_PM6,Cotoneaster coriaceus,Plantae,Late cotoneaster,80,0,0,0,1

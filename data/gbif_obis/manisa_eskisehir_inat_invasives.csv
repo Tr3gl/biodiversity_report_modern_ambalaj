@@ -1,0 +1,246 @@
+﻿region,species,iconic_group,common_name,min_radius_detected_km,count_15km,count_30km,count_50km,count_80km
+Eskisehir_OSB,Corythucha arcuata,Insecta,oak lace bug,15,70,71,72,78
+Eskisehir_OSB,Felis catus,Mammalia,Domestic Cat,15,26,28,29,34
+Eskisehir_OSB,Harmonia axyridis,Insecta,Asian Lady Beetle,15,23,24,28,33
+Eskisehir_OSB,Leptoglossus occidentalis,Insecta,Western Conifer Seed Bug,15,15,15,17,24
+Eskisehir_OSB,Canis familiaris,Mammalia,Domestic Dog,15,13,13,14,24
+Eskisehir_OSB,Zelus renardii,Insecta,Leafhopper Assassin Bug,15,7,8,8,12
+Eskisehir_OSB,Aesculus hippocastanum,Plantae,horse-chestnut,15,4,6,6,6
+Eskisehir_OSB,Acer negundo,Plantae,box elder,15,5,5,5,5
+Eskisehir_OSB,Calendula officinalis,Plantae,pot marigold,15,5,5,5,5
+Eskisehir_OSB,Leptinotarsa decemlineata,Insecta,Colorado Potato Beetle,15,2,4,5,7
+Eskisehir_OSB,Trachemys scripta,Reptilia,Pond Slider,15,4,4,4,8
+Eskisehir_OSB,Ailanthus altissima,Plantae,tree-of-heaven,15,3,3,3,5
+Eskisehir_OSB,Maclura pomifera,Plantae,Osage-orange,15,3,3,3,4
+Eskisehir_OSB,Gallus gallus,Aves,Red Junglefowl,15,2,2,3,3
+Eskisehir_OSB,Psittacula krameri,Aves,Rose-ringed Parakeet,15,2,2,2,2
+Eskisehir_OSB,Rattus norvegicus,Mammalia,Brown Rat,15,2,2,2,2
+Eskisehir_OSB,Bidens,Plantae,Beggarticks,15,2,2,2,2
+Eskisehir_OSB,Laburnum anagyroides,Plantae,Common Laburnum,15,2,2,2,2
+Eskisehir_OSB,Robinia pseudoacacia,Plantae,black locust,15,2,2,2,2
+Eskisehir_OSB,Salix babylonica,Plantae,weeping willow,15,2,2,2,2
+Eskisehir_OSB,Syringa vulgaris,Plantae,common lilac,15,2,2,2,2
+Eskisehir_OSB,Sceliphron curvatum,Insecta,Asian Mud-dauber Wasp,15,2,2,2,2
+Eskisehir_OSB,Cotoneaster coriaceus,Plantae,Late cotoneaster,15,2,2,2,2
+Eskisehir_OSB,Cairina moschata,Aves,Muscovy Duck,15,1,1,1,2
+Eskisehir_OSB,Oncorhynchus mykiss,Actinopterygii,Rainbow Trout,15,1,1,1,1
+Eskisehir_OSB,Ribes aureum,Plantae,golden currant,15,1,1,1,2
+Eskisehir_OSB,Amorpha fruticosa,Plantae,false indigo bush,15,1,1,1,1
+Eskisehir_OSB,Xanthium strumarium,Plantae,rough cocklebur,15,1,1,1,1
+Eskisehir_OSB,Koelreuteria paniculata,Plantae,golden rain tree,15,1,1,1,1
+Eskisehir_OSB,Amaranthus retroflexus,Plantae,Redroot Amaranth,15,1,1,1,4
+Eskisehir_OSB,Pelodiscus sinensis,Reptilia,Chinese Softshell Turtle,15,1,1,1,1
+Eskisehir_OSB,Cosmos bipinnatus,Plantae,garden cosmos,15,1,1,1,1
+Eskisehir_OSB,Prunus amygdalus,Plantae,Almond,15,1,1,1,3
+Eskisehir_OSB,Lonicera japonica,Plantae,Japanese honeysuckle,15,1,1,1,1
+Eskisehir_OSB,Lycium barbarum,Plantae,matrimony vine,15,1,1,1,2
+Eskisehir_OSB,Halyomorpha halys,Insecta,Brown Marmorated Stink Bug,15,1,1,1,1
+Eskisehir_OSB,Poecilia,Actinopterygii,Mollies,15,1,1,1,1
+Eskisehir_OSB,Kerria japonica,Plantae,Japanese Kerria,15,1,1,1,1
+Eskisehir_OSB,Spiraea japonica,Plantae,Japanese Spirea,15,1,1,1,1
+Eskisehir_OSB,Metcalfa pruinosa,Insecta,Citrus Flatid Planthopper,15,1,1,1,1
+Eskisehir_OSB,Berberis aquifolium,Plantae,Oregon grape,15,1,1,1,1
+Eskisehir_OSB,Prunus armeniaca,Plantae,apricot,15,1,1,1,1
+Eskisehir_OSB,Spiraea × vanhouttei,Plantae,Van Houtte's Spirea,15,1,1,1,1
+Eskisehir_OSB,Ceratitis capitata,Insecta,Mediterranean Fruit Fly,15,1,1,1,2
+Eskisehir_OSB,Stictocephala bisonia,Insecta,Buffalo Treehopper,15,1,1,1,1
+Eskisehir_OSB,Numida meleagris,Aves,Helmeted Guineafowl,30,0,1,1,1
+Eskisehir_OSB,Salvia officinalis,Plantae,garden sage,30,0,1,1,2
+Eskisehir_OSB,Leucocoprinus birnbaumii,Fungi,flowerpot parasol,30,0,1,1,1
+Eskisehir_OSB,Lavandula angustifolia,Plantae,Common Lavender,30,0,1,1,1
+Eskisehir_OSB,Xanthium orientale,Plantae,common cocklebur,30,0,1,1,1
+Eskisehir_OSB,Opuntia humifusa,Plantae,low pricklypear,50,0,0,3,3
+Eskisehir_OSB,Alcea rosea,Plantae,Hollyhock,50,0,0,2,3
+Eskisehir_OSB,Opuntia stricta,Plantae,shell mound pricklypear,50,0,0,1,1
+Eskisehir_OSB,Bos taurus,Mammalia,Domestic Cattle,50,0,0,1,1
+Eskisehir_OSB,Ovis aries,Mammalia,Domestic Sheep,50,0,0,1,1
+Eskisehir_OSB,Oxalis articulata,Plantae,pink-sorrel,80,0,0,0,2
+Eskisehir_OSB,Morus nigra,Plantae,black mulberry,80,0,0,0,2
+Eskisehir_OSB,Solanum lycopersicum,Plantae,tomato,80,0,0,0,1
+Eskisehir_OSB,Melia azedarach,Plantae,Chinaberry,80,0,0,0,1
+Eskisehir_OSB,Solanum tuberosum,Plantae,potato,80,0,0,0,1
+Eskisehir_OSB,Datura stramonium,Plantae,jimsonweed,80,0,0,0,1
+Eskisehir_OSB,Morus alba,Plantae,white mulberry,80,0,0,0,1
+Eskisehir_OSB,Amaranthus albus,Plantae,prostrate pigweed,80,0,0,0,1
+Eskisehir_OSB,Xanthium spinosum,Plantae,spiny cocklebur,80,0,0,0,1
+Eskisehir_OSB,Chenopodium album,Plantae,Common Lambsquarters,80,0,0,0,1
+Eskisehir_OSB,Datura wrightii,Plantae,Sacred Datura,80,0,0,0,1
+Eskisehir_OSB,Oenothera glazioviana,Plantae,Large-flowered Evening-primrose,80,0,0,0,1
+Eskisehir_OSB,Plexippus paykulli,Arachnida,Pantropical Jumping Spider,80,0,0,0,1
+Eskisehir_OSB,Canna indica,Plantae,Indian shot,80,0,0,0,1
+Eskisehir_OSB,Euphorbia prostrata,Plantae,prostrate sandmat,80,0,0,0,1
+Manisa_OSB,Felis catus,Mammalia,Domestic Cat,15,6,174,201,302
+Manisa_OSB,Plexippus paykulli,Arachnida,Pantropical Jumping Spider,15,2,84,127,230
+Manisa_OSB,Vespa orientalis,Insecta,Oriental Hornet,15,5,86,104,170
+Manisa_OSB,Periplaneta americana,Insecta,American Cockroach,15,2,47,52,53
+Manisa_OSB,Zelus renardii,Insecta,Leafhopper Assassin Bug,15,2,37,51,83
+Manisa_OSB,Equus caballus,Mammalia,Domestic Horse,15,10,18,23,25
+Manisa_OSB,Canis familiaris,Mammalia,Domestic Dog,15,1,11,23,49
+Manisa_OSB,Nezara viridula,Insecta,Southern Green Stink Bug,15,1,14,23,58
+Manisa_OSB,Ailanthus altissima,Plantae,tree-of-heaven,15,2,10,16,30
+Manisa_OSB,Oxalis pes-caprae,Plantae,Bermuda buttercup,15,1,4,16,25
+Manisa_OSB,Alcea rosea,Plantae,Hollyhock,15,8,11,14,28
+Manisa_OSB,Trachemys scripta,Reptilia,Pond Slider,15,3,6,7,15
+Manisa_OSB,Xanthium spinosum,Plantae,spiny cocklebur,15,3,6,7,17
+Manisa_OSB,Amaranthus albus,Plantae,prostrate pigweed,15,2,6,6,16
+Manisa_OSB,Oxalis corniculata,Plantae,Creeping Woodsorrel,15,1,5,5,6
+Manisa_OSB,Robinia pseudoacacia,Plantae,black locust,15,1,1,5,23
+Manisa_OSB,Ceratitis capitata,Insecta,Mediterranean Fruit Fly,15,1,4,5,6
+Manisa_OSB,Amaranthus retroflexus,Plantae,Redroot Amaranth,15,1,3,4,6
+Manisa_OSB,Gambusia holbrooki,Actinopterygii,Eastern Mosquitofish,15,2,3,3,4
+Manisa_OSB,Equus asinus,Mammalia,Donkey,15,2,3,3,3
+Manisa_OSB,Albizia julibrissin,Plantae,Persian silk tree,15,1,1,3,4
+Manisa_OSB,Mirabilis jalapa,Plantae,marvel of Peru,15,1,1,3,6
+Manisa_OSB,Euphorbia prostrata,Plantae,prostrate sandmat,15,1,3,3,3
+Manisa_OSB,Morus nigra,Plantae,black mulberry,15,1,1,2,6
+Manisa_OSB,Abutilon theophrasti,Plantae,velvetleaf,15,1,1,1,1
+Manisa_OSB,Erigeron canadensis,Plantae,horseweed,15,1,1,1,1
+Manisa_OSB,Capra hircus,Mammalia,Domestic Goat,15,1,1,1,4
+Manisa_OSB,Xanthium orientale,Plantae,common cocklebur,15,1,1,1,1
+Manisa_OSB,Oenothera lindheimeri,Plantae,clockweed,15,1,1,1,3
+Manisa_OSB,Psittacula krameri,Aves,Rose-ringed Parakeet,30,0,43,59,60
+Manisa_OSB,Acridotheres tristis,Aves,Common Myna,30,0,48,49,49
+Manisa_OSB,Nicotiana glauca,Plantae,tree tobacco,30,0,15,23,25
+Manisa_OSB,Acacia saligna,Plantae,golden wreath wattle,30,0,6,23,27
+Manisa_OSB,Salicornia europaea,Plantae,Common Glasswort,30,0,1,19,21
+Manisa_OSB,Lantana camara,Plantae,common lantana,30,0,7,15,25
+Manisa_OSB,Halyomorpha halys,Insecta,Brown Marmorated Stink Bug,30,0,5,8,12
+Manisa_OSB,Schinus molle,Plantae,Peruvian Pepper Tree,30,0,4,8,15
+Manisa_OSB,Rhynchophorus ferrugineus,Insecta,Red Palm Weevil,30,0,4,7,19
+Manisa_OSB,Rattus norvegicus,Mammalia,Brown Rat,30,0,3,7,7
+Manisa_OSB,Prunus amygdalus,Plantae,Almond,30,0,3,7,9
+Manisa_OSB,Leptoglossus occidentalis,Insecta,Western Conifer Seed Bug,30,0,1,7,16
+Manisa_OSB,Aedes albopictus,Insecta,Asian Tiger Mosquito,30,0,4,5,9
+Manisa_OSB,Morus alba,Plantae,white mulberry,30,0,3,5,8
+Manisa_OSB,Eucalyptus camaldulensis,Plantae,River Red Gum,30,0,2,5,13
+Manisa_OSB,Melia azedarach,Plantae,Chinaberry,30,0,1,5,15
+Manisa_OSB,Opuntia ficus-indica,Plantae,Indian fig opuntia,30,0,1,5,16
+Manisa_OSB,Eriobotrya japonica,Plantae,Loquat,30,0,4,4,6
+Manisa_OSB,Psittacula eupatria,Aves,Alexandrine Parakeet,30,0,3,4,4
+Manisa_OSB,Leucaena leucocephala,Plantae,White leadtree,30,0,3,4,4
+Manisa_OSB,Chenopodium album,Plantae,Common Lambsquarters,30,0,3,4,7
+Manisa_OSB,Cortaderia selloana,Plantae,Pampas Grass,30,0,1,4,4
+Manisa_OSB,Potentilla indica,Plantae,mock strawberry,30,0,3,3,4
+Manisa_OSB,Antirrhinum majus,Plantae,Snapdragon,30,0,1,3,6
+Manisa_OSB,Oxalis debilis,Plantae,Largeflower pink-sorrel,30,0,1,3,5
+Manisa_OSB,Cairina moschata,Aves,Muscovy Duck,30,0,2,2,5
+Manisa_OSB,Harmonia axyridis,Insecta,Asian Lady Beetle,30,0,2,2,6
+Manisa_OSB,Ricinus communis,Plantae,castor bean,30,0,2,2,4
+Manisa_OSB,Maclura pomifera,Plantae,Osage-orange,30,0,2,2,3
+Manisa_OSB,Washingtonia robusta,Plantae,Mexican Fan Palm,30,0,2,2,2
+Manisa_OSB,Solanum lycopersicum,Plantae,tomato,30,0,1,2,2
+Manisa_OSB,Laburnum anagyroides,Plantae,Common Laburnum,30,0,1,2,2
+Manisa_OSB,Datura stramonium,Plantae,jimsonweed,30,0,1,2,6
+Manisa_OSB,Oxalis articulata,Plantae,pink-sorrel,30,0,1,2,2
+Manisa_OSB,Datura wrightii,Plantae,Sacred Datura,30,0,1,2,4
+Manisa_OSB,Agave americana,Plantae,American century plant,30,0,1,2,16
+Manisa_OSB,Lonicera implexa,Plantae,Mediterranean Honeysuckle,30,0,1,2,3
+Manisa_OSB,Cenchrus longisetus,Plantae,feathertop,30,0,1,2,2
+Manisa_OSB,Cygnus atratus,Aves,Black Swan,30,0,1,1,1
+Manisa_OSB,Rattus rattus,Mammalia,Black Rat,30,0,1,1,3
+Manisa_OSB,Solanum tuberosum,Plantae,potato,30,0,1,1,1
+Manisa_OSB,Carassius auratus,Actinopterygii,Goldfish,30,0,1,1,1
+Manisa_OSB,Phoenicolacerta laevis,Reptilia,Lebanon Lizard,30,0,1,1,5
+Manisa_OSB,Erigeron bonariensis,Plantae,Flax-leaved Horseweed,30,0,1,1,16
+Manisa_OSB,Phoenix canariensis,Plantae,Canary Island palm,30,0,1,1,4
+Manisa_OSB,Vachellia farnesiana,Plantae,Sweet acacia,30,0,1,1,1
+Manisa_OSB,Hermetia illucens,Insecta,Black Soldier Fly,30,0,1,1,1
+Manisa_OSB,Deroceras reticulatum,Mollusca,Milky Slug,30,0,1,1,1
+Manisa_OSB,Ruellia simplex,Plantae,Mexican Ruellia,30,0,1,1,1
+Manisa_OSB,Nandina domestica,Plantae,Heavenly bamboo,30,0,1,1,1
+Manisa_OSB,Broussonetia papyrifera,Plantae,Paper mulberry,30,0,1,1,9
+Manisa_OSB,Euphorbia hypericifolia,Plantae,graceful spurge,30,0,1,1,1
+Manisa_OSB,Supella longipalpa,Insecta,Brown-banded Cockroach,30,0,1,1,2
+Manisa_OSB,Cydalima perspectalis,Insecta,Box Tree Moth,30,0,1,1,1
+Manisa_OSB,Physella acuta,Mollusca,Acute Bladder Snail,30,0,1,1,1
+Manisa_OSB,Lissachatina fulica,Mollusca,African Giant Snail,30,0,1,1,1
+Manisa_OSB,Erythrostemon gilliesii,Plantae,yellow bird-of-paradise shrub,30,0,1,1,1
+Manisa_OSB,Carpobrotus edulis,Plantae,sea fig,50,0,0,14,23
+Manisa_OSB,Carpobrotus acinaciformis,Plantae,Sally-my-handsome,50,0,0,3,15
+Manisa_OSB,Parkinsonia aculeata,Plantae,Mexican palo verde,50,0,0,2,3
+Manisa_OSB,Papaver somniferum,Plantae,opium poppy,50,0,0,2,2
+Manisa_OSB,Prunus armeniaca,Plantae,apricot,50,0,0,2,3
+Manisa_OSB,Euryops pectinatus,Plantae,grey-leaved euryops,50,0,0,2,4
+Manisa_OSB,Agapornis fischeri,Aves,Fischer's Lovebird,50,0,0,1,1
+Manisa_OSB,Callinectes sapidus,Animalia,Atlantic Blue Crab,50,0,0,1,1
+Manisa_OSB,Eucalyptus globulus,Plantae,Tasmanian blue gum,50,0,0,1,1
+Manisa_OSB,Pyracantha angustifolia,Plantae,Narrowleaf Firethorn,50,0,0,1,2
+Manisa_OSB,Solanum rostratum,Plantae,buffalo-bur,50,0,0,1,1
+Manisa_OSB,Alopochen aegyptiaca,Aves,Egyptian Goose,50,0,0,1,1
+Manisa_OSB,Calendula officinalis,Plantae,pot marigold,50,0,0,1,2
+Manisa_OSB,Cannabis sativa,Plantae,Cannabis,50,0,0,1,1
+Manisa_OSB,Cuscuta campestris,Plantae,Field Dodder,50,0,0,1,2
+Manisa_OSB,Ligustrum lucidum,Plantae,tree privet,50,0,0,1,2
+Manisa_OSB,Ligustrum ovalifolium,Plantae,garden privet,50,0,0,1,1
+Manisa_OSB,Phoenix dactylifera,Plantae,Date Palm,50,0,0,1,1
+Manisa_OSB,Prunus persica,Plantae,Peach,50,0,0,1,2
+Manisa_OSB,Solanum elaeagnifolium,Plantae,silverleaf nightshade,50,0,0,1,1
+Manisa_OSB,Diospyros kaki,Plantae,Japanese Persimmon,50,0,0,1,1
+Manisa_OSB,Pterois miles,Actinopterygii,Indian Lionfish,50,0,0,1,9
+Manisa_OSB,Tradescantia pallida,Plantae,Purple Heart,50,0,0,1,1
+Manisa_OSB,Polygala myrtifolia,Plantae,Sweet Pea Shrub,50,0,0,1,2
+Manisa_OSB,Buxus microphylla,Plantae,Small-leaved Box,50,0,0,1,1
+Manisa_OSB,Pantomorus cervinus,Insecta,Fuller's rose weevil,50,0,0,1,2
+Manisa_OSB,Austrocylindropuntia subulata,Plantae,Eve's Needle Cactus,50,0,0,1,2
+Manisa_OSB,Podarcis siculus,Reptilia,Italian Wall Lizard,50,0,0,1,1
+Manisa_OSB,Laccaria fraterna,Fungi,gumtree deceiver,50,0,0,1,1
+Manisa_OSB,Conomurex persicus,Mollusca,Persian Conch,50,0,0,1,1
+Manisa_OSB,Brachidontes pharaonis,Mollusca,Pharaoh Mussel,50,0,0,1,4
+Manisa_OSB,Xylotrechus stebbingi,Insecta,,50,0,0,1,5
+Manisa_OSB,Opuntia bonaerensis,Plantae,,50,0,0,1,2
+Manisa_OSB,Phytolacca americana,Plantae,American pokeweed,80,0,0,0,14
+Manisa_OSB,Amaranthus blitoides,Plantae,procumbent pigweed,80,0,0,0,6
+Manisa_OSB,Sceliphron curvatum,Insecta,Asian Mud-dauber Wasp,80,0,0,0,6
+Manisa_OSB,Amaranthus viridis,Plantae,green amaranth,80,0,0,0,5
+Manisa_OSB,Symphyotrichum squamatum,Plantae,saltmarsh aster,80,0,0,0,5
+Manisa_OSB,Erigeron sumatrensis,Plantae,tropical horseweed,80,0,0,0,4
+Manisa_OSB,Cymbalaria muralis,Plantae,Ivy-leaved toadflax,80,0,0,0,3
+Manisa_OSB,Cosmos sulphureus,Plantae,Yellow Cosmos,80,0,0,0,2
+Manisa_OSB,Helianthus annuus,Plantae,Common Sunflower,80,0,0,0,2
+Manisa_OSB,Salix babylonica,Plantae,weeping willow,80,0,0,0,2
+Manisa_OSB,Euphorbia maculata,Plantae,Spotted spurge,80,0,0,0,2
+Manisa_OSB,Bos taurus,Mammalia,Domestic Cattle,80,0,0,0,2
+Manisa_OSB,Siganus luridus,Actinopterygii,Dusky Spinefoot,80,0,0,0,2
+Manisa_OSB,Ovis aries,Mammalia,Domestic Sheep,80,0,0,0,2
+Manisa_OSB,Belonochilus numenius,Insecta,Sycamore Seed Bug,80,0,0,0,2
+Manisa_OSB,Euonymus japonicus,Plantae,Japanese spindle tree,80,0,0,0,2
+Manisa_OSB,Ziziphus jujuba,Plantae,Jujube,80,0,0,0,2
+Manisa_OSB,Stephanolepis diaspros,Actinopterygii,Reticulated Leatherjacket,80,0,0,0,2
+Manisa_OSB,Novius cardinalis,Insecta,Vedalia Beetle,80,0,0,0,2
+Manisa_OSB,Hesperocyparis lusitanica,Plantae,Mexican cypress,80,0,0,0,2
+Manisa_OSB,Gallus gallus,Aves,Red Junglefowl,80,0,0,0,1
+Manisa_OSB,Oryctolagus cuniculus,Mammalia,European Rabbit,80,0,0,0,1
+Manisa_OSB,Opuntia stricta,Plantae,shell mound pricklypear,80,0,0,0,1
+Manisa_OSB,Parthenocissus quinquefolia,Plantae,Virginia creeper,80,0,0,0,1
+Manisa_OSB,Ipomoea purpurea,Plantae,common morning-glory,80,0,0,0,1
+Manisa_OSB,Styphnolobium japonicum,Plantae,Japanese pagoda tree,80,0,0,0,1
+Manisa_OSB,Gleditsia triacanthos,Plantae,honey locust,80,0,0,0,1
+Manisa_OSB,Carpobrotus chilensis,Plantae,Chilean sea fig,80,0,0,0,1
+Manisa_OSB,Azolla filiculoides,Plantae,water fern,80,0,0,0,1
+Manisa_OSB,Lemna minuta,Plantae,Least Duckweed,80,0,0,0,1
+Manisa_OSB,Icerya purchasi,Insecta,Cottony cushion scale,80,0,0,0,1
+Manisa_OSB,Oenothera biennis,Plantae,common evening-primrose,80,0,0,0,1
+Manisa_OSB,Citrullus lanatus,Plantae,Watermelon,80,0,0,0,1
+Manisa_OSB,Lavandula dentata,Plantae,French lavender,80,0,0,0,1
+Manisa_OSB,Amaranthus hybridus,Plantae,Smooth Pigweed,80,0,0,0,1
+Manisa_OSB,Campsis radicans,Plantae,American trumpet vine,80,0,0,0,1
+Manisa_OSB,Cucurbita pepo,Plantae,American pumpkin,80,0,0,0,1
+Manisa_OSB,Ipomoea indica,Plantae,oceanblue morning glory,80,0,0,0,1
+Manisa_OSB,Opuntia microdasys,Plantae,Bunny Ears Cactus,80,0,0,0,1
+Manisa_OSB,Aesculus hippocastanum,Plantae,horse-chestnut,80,0,0,0,1
+Manisa_OSB,Baccharis halimifolia,Plantae,groundsel tree,80,0,0,0,1
+Manisa_OSB,Oreochromis mossambicus,Actinopterygii,Mozambique Tilapia,80,0,0,0,1
+Manisa_OSB,Cucurbita moschata,Plantae,Squash,80,0,0,0,1
+Manisa_OSB,Pistacia vera,Plantae,Pistachio,80,0,0,0,1
+Manisa_OSB,Lavandula angustifolia,Plantae,Common Lavender,80,0,0,0,1
+Manisa_OSB,Zephyranthes candida,Plantae,White rain-lily,80,0,0,0,1
+Manisa_OSB,Teucrium fruticans,Plantae,Tree Germander,80,0,0,0,1
+Manisa_OSB,Agapanthus praecox,Plantae,blue lily,80,0,0,0,1
+Manisa_OSB,Citrus trifoliata,Plantae,trifoliate orange,80,0,0,0,1
+Manisa_OSB,Tempyra biguttula,Insecta,Large-spotted Seed Bug,80,0,0,0,1
+Manisa_OSB,Sedum palmeri,Plantae,Palmer's Sedum,80,0,0,0,1
+Manisa_OSB,Parupeneus forsskali,Actinopterygii,Red Sea Goatfish,80,0,0,0,1
+Manisa_OSB,Paysandisia archon,Insecta,Palm Moth,80,0,0,0,1
+Manisa_OSB,Amnestus pusillus,Insecta,,80,0,0,0,1
+Manisa_OSB,Freesia leichtlinii,Plantae,Dune Kammetjie,80,0,0,0,1
+Manisa_OSB,Campylomma miyamotoi,Insecta,,80,0,0,0,1

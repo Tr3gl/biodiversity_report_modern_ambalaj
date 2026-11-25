@@ -1,0 +1,26 @@
+﻿species,group,status,OBIS_whole_Marmara,OBIS_TEDDDAS_30km,GBIF_whole_Marmara_2000,GBIF_TEDDDAS_30km_sea100m,note
+Tursiops truncatus,Cetacea,LC (Med VU),78,0,77,0,Bottlenose dolphin
+Phocoena phocoena,Cetacea,EN (Black Sea/Marmara),28,0,27,0,Harbor porpoise
+Delphinus delphis,Cetacea,EN (Med),7,0,10,0,Short-beaked common dolphin
+Pinna nobilis,Bivalvia,CR,7,0,8,0,Noble pen shell (Marmara refuge / MME)
+Pseudobranchiomma marmarensis,Polychaeta,Marmara Endemic,1,1,0,0,Renamed Bispira marmarensis (2023)
+Bispira marmarensis,Polychaeta,Marmara Endemic,0,0,0,0,Valid 2023 combination
+Paraphyllina kubanci,Scyphozoa,Marmara Endemic,1,1,0,0,Deep-water jellyfish
+Caryophyllia smithii,Anthozoa,Protected Coral,1,0,0,0,Stony cup coral
+Savalia savaglia,Anthozoa,Protected Coral,0,0,0,0,False black coral (Marmara deep)
+Posidonia oceanica,Seagrass,LC (Habitat Priority),1,0,5,0,Neptune grass
+Zostera marina,Seagrass,LC (Habitat Priority),0,0,1,0,Eelgrass
+Zostera noltei,Seagrass,LC (Habitat Priority),0,0,0,0,Dwarf eelgrass
+Cymodocea nodosa,Seagrass,LC (Habitat Priority),0,0,0,0,Little Neptune grass
+Sciaena umbra,Teleostei,NT,1,0,3,1,Brown meagre
+Pomatomus saltatrix,Teleostei,VU,11,0,10,0,Bluefish (Lufer)
+Squalus acanthias,Elasmobranchii,VU,0,0,0,0,Spiny dogfish
+Raja clavata,Elasmobranchii,NT,3,0,5,0,Thornback ray
+Puffinus yelkouan,Seabird,VU,362,0,2967,1,Yelkouan shearwater
+Rapana venosa,Marine IAS,GRIIS IAS,11,0,12,0,Veined rapa whelk
+Mnemiopsis leidyi,Marine IAS,GRIIS IAS,10,0,11,0,Warty comb jelly
+Callinectes sapidus,Marine IAS,GRIIS IAS,1,0,2,0,Blue crab
+Anadara kagoshimensis,Marine IAS,GRIIS IAS,2,0,2,0,Invasive ark clam
+Gonyaulax fragilis,Mucilage/HAB,Dinoflagellate,1,0,1,0,Key mucilage polysaccharide producer
+Pseudo-nitzschia seriata,Mucilage/HAB,Diatom,27,7,2,0,ASP-linked diatom
+Prorocentrum cordatum,Mucilage/HAB,Dinoflagellate,31,4,3,0,Eutrophication HAB

@@ -1,0 +1,3 @@
+﻿region,speciesKey,species,scientificName,kingdom,class,family,iucn_category,local_records,turkey_records,world_records,turkey_share_pct,endemism_tier
+Corlu_Ergene_Basin,12266131,Lophiolepis baytopae,"Lophiolepis baytopae (P.H.Davis & Parris) Del Guacchio, Bures, Iamonico & P.Caputo",Plantae,Magnoliopsida,Asteraceae,NOT_EVALUATED,1,2,2,100.0,Strict Turkish Endemic (>=95% TR)
+Sakarya_Arifiye,2363000,Alburnus escherichii,"Alburnus escherichii Steindachner, 1897",Animalia,,Cyprinidae,LEAST_CONCERN,48,180,183,98.4,Strict Turkish Endemic (>=95% TR)

@@ -1,0 +1,79 @@
+﻿factory,species,kingdom,class,family,iucn_category,endemism_class,turkey_share_pct,turkey_records,world_records,eoo_area_km2,factory_inside_EOO,dist_to_eoo_boundary_km,nearest_record_km,nearest_ring,records_15km,records_30km,records_50km,records_80km,source_flag
+Corlu_Ergene,Lacerta diplochondrodes,Animalia,Squamata,Lacertidae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),5.8,134,2311,362157.9,True,0.0,28.21,15-30 km (Local Basin),0,1,9,20,iNat+GBIF
+Corlu_Ergene,Vipera,Animalia,Squamata,Viperidae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.1,128,195358,957079.9,True,0.0,37.74,30-50 km (Sub-Region),0,0,1,5,iNat+GBIF
+Corlu_Ergene,Abies nordmanniana,Plantae,Pinopsida,Pinaceae,LEAST_CONCERN,Regional/iNat-Flagged Endemic (<80% TR),2.1,139,6575,365425.8,True,0.0,66.82,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Corlu_Ergene,Centaurea salonitana,Plantae,Magnoliopsida,Asteraceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.2,2,1245,577083.7,True,0.0,111.21,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Corlu_Ergene,Linum tauricum,Plantae,Magnoliopsida,Linaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.4,2,467,507457.1,True,0.0,114.71,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Corlu_Ergene,Crocus olivieri,Plantae,Liliopsida,Iridaceae,NOT_EVALUATED,Regional Sub-Endemic / Euxine-Balkan,26.0,20,77,347309.6,True,0.0,117.48,>80 km (Ecoregion),0,0,0,0,Literature+GBIF
+Corlu_Ergene,Scutellaria orientalis,Plantae,Magnoliopsida,Lamiaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),11.9,125,1050,1089929.0,True,0.0,163.95,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Corlu_Ergene,Verbascum bugulifolium,Plantae,Magnoliopsida,Scrophulariaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),61.9,13,21,6593.2,False,37.62,37.54,30-50 km (Sub-Region),0,0,1,4,iNat+GBIF
+Corlu_Ergene,Lophiolepis baytopae,Plantae,Magnoliopsida,Asteraceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,2,2,0.0,False,38.22,38.14,30-50 km (Sub-Region),0,0,1,1,Literature+GBIF
+Corlu_Ergene,Centaurea hermannii,Plantae,Magnoliopsida,Asteraceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,4,4,3439.7,False,41.56,42.25,30-50 km (Sub-Region),0,0,1,2,iNat+GBIF
+Corlu_Ergene,Crocus pestalozzae,Plantae,Liliopsida,Iridaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),58.3,7,12,607.1,False,47.89,47.81,30-50 km (Sub-Region),0,0,1,1,iNat+GBIF
+Corlu_Ergene,Centaurea kilaea,Plantae,Magnoliopsida,Asteraceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,10,10,1158.2,False,64.53,64.5,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Lissotriton kosswigi,Animalia,Amphibia,Salamandridae,VULNERABLE,Strict Turkish Endemic (>=95% TR),100.0,8,8,8084.3,True,0.0,6.62,5-15 km (Near Buffer),1,1,6,6,iNat+GBIF
+Sakarya_Arifiye,Luciobarbus escherichii,Animalia,,Cyprinidae,LEAST_CONCERN,Regional Sub-Endemic / Euxine-Balkan,31.1,28,90,113095.2,True,0.0,9.37,5-15 km (Near Buffer),8,8,9,9,Literature+GBIF
+Sakarya_Arifiye,Alburnus escherichii,Animalia,,Cyprinidae,LEAST_CONCERN,Strict Turkish Endemic (>=95% TR),98.4,180,183,208274.0,True,0.0,9.69,5-15 km (Near Buffer),42,53,53,56,Literature+GBIF
+Sakarya_Arifiye,Darevskia bithynica,Animalia,Squamata,Lacertidae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,75,75,53872.7,True,0.0,14.88,5-15 km (Near Buffer),3,6,7,10,iNat+GBIF
+Sakarya_Arifiye,Lampetra lanceolata,Animalia,Petromyzonti,Petromyzontidae,CRITICALLY_ENDANGERED,Strict Turkish Endemic (>=95% TR),100.0,23,23,36314.7,True,0.0,16.4,15-30 km (Local Basin),0,4,4,4,Literature+GBIF
+Sakarya_Arifiye,Galanthus plicatus,Plantae,Liliopsida,Amaryllidaceae,LEAST_CONCERN,Regional/iNat-Flagged Endemic (<80% TR),1.1,38,3492,123524.9,True,0.0,19.35,15-30 km (Local Basin),0,2,4,8,iNat+GBIF
+Sakarya_Arifiye,Ommatotriton nesterovi,Animalia,Amphibia,Salamandridae,LEAST_CONCERN,Strict Turkish Endemic (>=95% TR),100.0,24,24,27916.4,True,0.0,24.19,15-30 km (Local Basin),0,1,6,10,iNat+GBIF
+Sakarya_Arifiye,Abies nordmanniana,Plantae,Pinopsida,Pinaceae,LEAST_CONCERN,Regional/iNat-Flagged Endemic (<80% TR),2.1,139,6575,365425.8,True,0.0,34.06,30-50 km (Sub-Region),0,0,1,2,iNat+GBIF
+Sakarya_Arifiye,Fumana laevis,Plantae,Magnoliopsida,Cistaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.6,29,4904,366784.7,True,0.0,35.87,30-50 km (Sub-Region),0,0,1,1,iNat+GBIF
+Sakarya_Arifiye,Salmo abanticus,Animalia,,Salmonidae,VULNERABLE,Strict Turkish Endemic (>=95% TR),100.0,8,8,1367.7,True,0.0,48.12,30-50 km (Sub-Region),0,0,1,7,iNat+GBIF
+Sakarya_Arifiye,Vipera,Animalia,Squamata,Viperidae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.1,128,195358,957079.9,True,0.0,70.63,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Phedimus obtusifolius,Plantae,Magnoliopsida,Crassulaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),30.8,4,13,25417.0,True,0.0,74.07,50-80 km (Extended Basin),0,0,0,2,iNat+GBIF
+Sakarya_Arifiye,Scutellaria orientalis,Plantae,Magnoliopsida,Lamiaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),11.9,125,1050,1089929.0,True,0.0,74.64,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Crocus olivieri,Plantae,Liliopsida,Iridaceae,NOT_EVALUATED,Regional Sub-Endemic / Euxine-Balkan,26.0,20,77,347309.6,True,0.0,97.51,>80 km (Ecoregion),0,0,0,0,Literature+GBIF
+Sakarya_Arifiye,Lacerta diplochondrodes,Animalia,Squamata,Lacertidae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),5.8,134,2311,362157.9,True,0.0,110.08,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Sakarya_Arifiye,Liquidambar orientalis,Plantae,Magnoliopsida,Altingiaceae,ENDANGERED,Regional/iNat-Flagged Endemic (<80% TR),23.0,45,196,516551.3,True,0.0,110.66,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Sakarya_Arifiye,Verbascum bithynicum,Plantae,Magnoliopsida,Scrophulariaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,22,22,35228.3,True,0.0,111.41,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Sakarya_Arifiye,Linum tauricum,Plantae,Magnoliopsida,Linaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.4,2,467,507457.1,True,0.0,278.79,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Sakarya_Arifiye,Centaurea salonitana,Plantae,Magnoliopsida,Asteraceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.2,2,1245,577083.7,True,0.0,285.18,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Sakarya_Arifiye,Squalius pursakensis,Animalia,,Cyprinidae,LEAST_CONCERN,Strict Turkish Endemic (>=95% TR),100.0,57,57,17425.6,False,9.5,9.69,5-15 km (Near Buffer),14,14,15,15,Literature+GBIF
+Sakarya_Arifiye,Oxynoemacheilus simavicus,Animalia,,Nemacheilidae,CRITICALLY_ENDANGERED,Strict Turkish Endemic (>=95% TR),100.0,213,213,36900.0,False,11.58,14.04,5-15 km (Near Buffer),8,8,8,40,Literature+GBIF
+Sakarya_Arifiye,Capoeta baliki,Animalia,,Cyprinidae,LEAST_CONCERN,Strict Turkish Endemic (>=95% TR),100.0,90,90,89777.9,False,10.01,14.35,5-15 km (Near Buffer),1,1,2,2,Literature+GBIF
+Sakarya_Arifiye,Campanula grandis,Plantae,Magnoliopsida,Campanulaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),50.0,3,6,22826.1,False,14.95,25.14,15-30 km (Local Basin),0,1,1,1,iNat+GBIF
+Sakarya_Arifiye,Salvia cadmica,Plantae,Magnoliopsida,Lamiaceae,NOT_EVALUATED,Anatolian/Turkish Endemic (80-95% TR),80.0,12,15,31295.7,False,25.38,25.36,15-30 km (Local Basin),0,4,4,4,iNat+GBIF
+Sakarya_Arifiye,Lophiolepis sintenisii,Plantae,Magnoliopsida,Asteraceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,10,10,27952.6,False,14.79,32.33,30-50 km (Sub-Region),0,0,1,1,iNat+GBIF
+Sakarya_Arifiye,Aubrieta canescens,Plantae,Magnoliopsida,Brassicaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,12,12,207795.9,False,30.66,33.47,30-50 km (Sub-Region),0,0,1,2,iNat+GBIF
+Sakarya_Arifiye,Grypocoris heinzi,Animalia,Insecta,Miridae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,12,12,11089.5,False,37.6,41.9,30-50 km (Sub-Region),0,0,2,3,iNat+GBIF
+Sakarya_Arifiye,Triturus anatolicus,Animalia,Amphibia,Salamandridae,LEAST_CONCERN,Anatolian/Turkish Endemic (80-95% TR),92.3,12,13,22857.1,False,8.33,49.08,30-50 km (Sub-Region),0,0,1,3,iNat+GBIF
+Sakarya_Arifiye,Centaurea kilaea,Plantae,Magnoliopsida,Asteraceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,10,10,1158.2,False,43.24,50.11,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Iris haussknechtii,Plantae,Liliopsida,Iridaceae,NOT_EVALUATED,Anatolian/Turkish Endemic (80-95% TR),85.7,6,7,23715.9,False,50.45,50.43,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Erodium sibthorpianum,Plantae,Magnoliopsida,Geraniaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,4,4,552.3,False,62.52,62.9,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Taeniopetalum obtusifolium,Plantae,Magnoliopsida,Apiaceae,NOT_EVALUATED,Regional Sub-Endemic / Euxine-Balkan,33.3,3,9,4107.9,False,66.17,65.99,50-80 km (Extended Basin),0,0,0,1,Literature+GBIF
+Sakarya_Arifiye,Astragalus xylobasis,Plantae,Magnoliopsida,Fabaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,22,22,180226.0,False,42.36,71.92,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Verbascum tossiense,Plantae,Magnoliopsida,Scrophulariaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,11,11,28559.7,False,42.36,71.92,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Polyommatus cornelia,Animalia,Insecta,Lycaenidae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,401,401,554467.1,False,26.43,75.3,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Echium orientale,Plantae,Magnoliopsida,Boraginaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,4,4,45.4,False,76.81,76.79,50-80 km (Extended Basin),0,0,0,3,iNat+GBIF
+Sakarya_Arifiye,Crocus pulchricolor,Plantae,Liliopsida,Iridaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,10,10,7861.2,False,35.57,77.3,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Crocus abantensis,Plantae,Liliopsida,Iridaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),66.7,2,3,0.0,False,77.32,77.3,50-80 km (Extended Basin),0,0,0,2,iNat+GBIF
+Sakarya_Arifiye,Arum euxinum,Plantae,Liliopsida,Araceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,4,4,387.5,False,77.36,77.35,50-80 km (Extended Basin),0,0,0,2,iNat+GBIF
+Sakarya_Arifiye,Asperula involucrata,Plantae,Magnoliopsida,Rubiaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,5,5,13873.1,False,77.36,77.35,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Crocus ancyrensis,Plantae,Liliopsida,Iridaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),64.0,32,50,73482.2,False,77.32,77.41,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Convolvulus galaticus,Plantae,Magnoliopsida,Convolvulaceae,NOT_EVALUATED,Anatolian/Turkish Endemic (80-95% TR),93.0,40,43,376462.0,False,78.11,78.21,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Sakarya_Arifiye,Trifolium pannonicum,Plantae,Magnoliopsida,Fabaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),3.4,33,977,386765.7,False,27.61,121.55,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Sakarya_Arifiye,Lophiolepis baytopae,Plantae,Magnoliopsida,Asteraceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,2,2,0.0,False,2.72,219.26,>80 km (Ecoregion),0,0,0,0,Literature+GBIF
+Zonguldak_Muslu_PM6,Darevskia bithynica,Animalia,Squamata,Lacertidae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,75,75,53872.7,True,0.0,10.1,5-15 km (Near Buffer),24,39,41,42,iNat+GBIF
+Zonguldak_Muslu_PM6,Abies nordmanniana,Plantae,Pinopsida,Pinaceae,LEAST_CONCERN,Regional/iNat-Flagged Endemic (<80% TR),2.1,139,6575,365425.8,True,0.0,35.12,30-50 km (Sub-Region),0,0,4,10,iNat+GBIF
+Zonguldak_Muslu_PM6,Scutellaria orientalis,Plantae,Magnoliopsida,Lamiaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),11.9,125,1050,1089929.0,True,0.0,70.8,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Zonguldak_Muslu_PM6,Lacerta diplochondrodes,Animalia,Squamata,Lacertidae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),5.8,134,2311,362157.9,True,0.0,95.9,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Zonguldak_Muslu_PM6,Vipera,Animalia,Squamata,Viperidae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.1,128,195358,957079.9,True,0.0,98.3,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Zonguldak_Muslu_PM6,Linum tauricum,Plantae,Magnoliopsida,Linaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.4,2,467,507457.1,True,0.0,353.13,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Zonguldak_Muslu_PM6,Centaurea salonitana,Plantae,Magnoliopsida,Asteraceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.2,2,1245,577083.7,True,0.0,356.48,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Zonguldak_Muslu_PM6,Galanthus plicatus,Plantae,Liliopsida,Amaryllidaceae,LEAST_CONCERN,Regional/iNat-Flagged Endemic (<80% TR),1.1,38,3492,123524.9,False,13.02,22.28,15-30 km (Local Basin),0,3,4,6,iNat+GBIF
+Zonguldak_Muslu_PM6,Grypocoris heinzi,Animalia,Insecta,Miridae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,12,12,11089.5,False,24.82,24.79,15-30 km (Local Basin),0,1,1,3,iNat+GBIF
+Zonguldak_Muslu_PM6,Capoeta baliki,Animalia,,Cyprinidae,LEAST_CONCERN,Strict Turkish Endemic (>=95% TR),100.0,90,90,89777.9,False,36.52,37.36,30-50 km (Sub-Region),0,0,2,2,Literature+GBIF
+Zonguldak_Muslu_PM6,Oxynoemacheilus banarescui,Animalia,,Nemacheilidae,NEAR_THREATENED,Strict Turkish Endemic (>=95% TR),100.0,71,71,32044.6,False,37.97,39.45,30-50 km (Sub-Region),0,0,43,43,Literature+GBIF
+Zonguldak_Muslu_PM6,Ommatotriton nesterovi,Animalia,Amphibia,Salamandridae,LEAST_CONCERN,Strict Turkish Endemic (>=95% TR),100.0,24,24,27916.4,False,27.39,47.65,30-50 km (Sub-Region),0,0,1,3,iNat+GBIF
+Zonguldak_Muslu_PM6,Seseli resinosum,Plantae,Magnoliopsida,Apiaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,10,10,2012.4,False,66.12,66.15,50-80 km (Extended Basin),0,0,0,1,iNat+GBIF
+Zonguldak_Muslu_PM6,Astragalus anthylloides,Plantae,Magnoliopsida,Fabaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,24,24,273945.0,False,70.76,70.8,50-80 km (Extended Basin),0,0,0,2,iNat+GBIF
+Zonguldak_Muslu_PM6,Astragalus mesogitanus,Plantae,Magnoliopsida,Fabaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),95.2,40,42,149058.7,False,69.14,70.8,50-80 km (Extended Basin),0,0,0,2,iNat+GBIF
+Zonguldak_Muslu_PM6,Fumana laevis,Plantae,Magnoliopsida,Cistaceae,NOT_EVALUATED,Regional/iNat-Flagged Endemic (<80% TR),0.6,29,4904,366784.7,False,34.89,70.8,50-80 km (Extended Basin),0,0,0,2,iNat+GBIF
+Zonguldak_Muslu_PM6,Salvia hypargeia,Plantae,Magnoliopsida,Lamiaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,37,37,149804.6,False,70.76,70.8,50-80 km (Extended Basin),0,0,0,2,iNat+GBIF
+Zonguldak_Muslu_PM6,Asperula involucrata,Plantae,Magnoliopsida,Rubiaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,5,5,13873.1,False,69.53,72.34,50-80 km (Extended Basin),0,0,0,2,iNat+GBIF
+Zonguldak_Muslu_PM6,Triturus anatolicus,Animalia,Amphibia,Salamandridae,LEAST_CONCERN,Anatolian/Turkish Endemic (80-95% TR),92.3,12,13,22857.1,False,25.29,91.12,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Zonguldak_Muslu_PM6,Verbascum bithynicum,Plantae,Magnoliopsida,Scrophulariaceae,NOT_EVALUATED,Strict Turkish Endemic (>=95% TR),100.0,22,22,35228.3,False,17.73,127.43,>80 km (Ecoregion),0,0,0,0,iNat+GBIF
+Zonguldak_Muslu_PM6,Crocus olivieri,Plantae,Liliopsida,Iridaceae,NOT_EVALUATED,Regional Sub-Endemic / Euxine-Balkan,26.0,20,77,347309.6,False,24.44,131.27,>80 km (Ecoregion),0,0,0,0,Literature+GBIF
+Zonguldak_Muslu_PM6,Liquidambar orientalis,Plantae,Magnoliopsida,Altingiaceae,ENDANGERED,Regional/iNat-Flagged Endemic (<80% TR),23.0,45,196,516551.3,False,22.54,239.72,>80 km (Ecoregion),0,0,0,0,iNat+GBIF

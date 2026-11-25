@@ -1,0 +1,34 @@
+[
+  {
+    "region": "Manisa_OSB",
+    "lat": 38.6165,
+    "lon": 27.365,
+    "total_50km": 105972,
+    "core_15km": 2726,
+    "iucn_counts": {
+      "LC": 78909,
+      "NE": 22092,
+      "NT": 3951,
+      "VU": 842,
+      "DD": 121,
+      "EN": 22,
+      "CR": 4
+    }
+  },
+  {
+    "region": "Eskisehir_OSB",
+    "lat": 39.739,
+    "lon": 30.655,
+    "total_50km": 26060,
+    "core_15km": 6865,
+    "iucn_counts": {
+      "LC": 18492,
+      "NE": 6726,
+      "NT": 410,
+      "VU": 275,
+      "EN": 105,
+      "DD": 24,
+      "CR": 5
+    }
+  }
+]

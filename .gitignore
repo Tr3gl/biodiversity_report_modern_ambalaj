@@ -1,0 +1,24 @@
+# Final report files (kept local, excluded from public code/data repository)
+report/
+data/ModernAmbalajBiyocesitlilikRaporu20252026.pdf
+
+# Third-party copyrighted / publisher PDFs and large external reports (all cited by DOI / official URL in README.md and sources/SOURCES_INDEX.md)
+sources/01_corporate_reports/
+sources/02_official_gov_and_laws/
+sources/03_scientific_papers_and_theses/
+
+# Legacy / superseded drafts and raw bulk dumps
+figures/
+figures_modern/fig4_biodiversity_5sites.png
+figures_modern/fig4_biodiversity_v2_4sites.png
+observations-803683.csv
+
+# Python / OS / environment artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db

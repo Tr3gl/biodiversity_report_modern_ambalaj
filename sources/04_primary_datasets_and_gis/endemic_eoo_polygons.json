@@ -1,0 +1,1678 @@
+[
+  {
+    "species": "Abies nordmanniana",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "LEAST_CONCERN",
+    "eoo_area_km2": 365425.8,
+    "hull_latlon": [
+      [
+        39.568,
+        26.6188
+      ],
+      [
+        39.8758,
+        32.7187
+      ],
+      [
+        40.2978,
+        39.2978
+      ],
+      [
+        40.9364,
+        44.4785
+      ],
+      [
+        41.6861,
+        44.8091
+      ],
+      [
+        42.7652,
+        43.997
+      ],
+      [
+        42.848,
+        43.7062
+      ],
+      [
+        41.726,
+        27.2168
+      ]
+    ]
+  },
+  {
+    "species": "Alburnus escherichii",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "LEAST_CONCERN",
+    "eoo_area_km2": 208274.0,
+    "hull_latlon": [
+      [
+        41.0,
+        28.7333
+      ],
+      [
+        39.0164,
+        29.975
+      ],
+      [
+        36.818,
+        31.353
+      ],
+      [
+        36.729,
+        31.594
+      ],
+      [
+        37.289,
+        33.791
+      ],
+      [
+        39.911,
+        38.767
+      ],
+      [
+        39.919,
+        38.759
+      ]
+    ]
+  },
+  {
+    "species": "Arum euxinum",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 387.5,
+    "hull_latlon": [
+      [
+        40.58,
+        31.28
+      ],
+      [
+        41.9237,
+        34.2278
+      ],
+      [
+        40.712,
+        31.5132
+      ],
+      [
+        40.6105,
+        31.2937
+      ]
+    ]
+  },
+  {
+    "species": "Asperula involucrata",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 13873.1,
+    "hull_latlon": [
+      [
+        40.58,
+        31.28
+      ],
+      [
+        40.8,
+        40.52
+      ],
+      [
+        40.9028,
+        31.6472
+      ]
+    ]
+  },
+  {
+    "species": "Astragalus anthylloides",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 273945.0,
+    "hull_latlon": [
+      [
+        40.3464,
+        32.4133
+      ],
+      [
+        36.8005,
+        32.6256
+      ],
+      [
+        36.668,
+        34.3852
+      ],
+      [
+        37.0289,
+        37.9806
+      ],
+      [
+        37.9556,
+        39.2678
+      ],
+      [
+        40.0264,
+        40.52
+      ],
+      [
+        41.4905,
+        33.67
+      ],
+      [
+        41.27,
+        32.68
+      ]
+    ]
+  },
+  {
+    "species": "Astragalus mesogitanus",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 149058.7,
+    "hull_latlon": [
+      [
+        37.7345,
+        29.2629
+      ],
+      [
+        37.0014,
+        29.5456
+      ],
+      [
+        36.6986,
+        32.6178
+      ],
+      [
+        36.9411,
+        33.2825
+      ],
+      [
+        37.7951,
+        35.0624
+      ],
+      [
+        38.4499,
+        35.1942
+      ],
+      [
+        38.6743,
+        35.1176
+      ],
+      [
+        41.27,
+        32.68
+      ]
+    ]
+  },
+  {
+    "species": "Campanula grandis",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 22826.1,
+    "hull_latlon": [
+      [
+        40.6356,
+        30.1011
+      ],
+      [
+        39.0606,
+        35.1797
+      ],
+      [
+        38.417,
+        40.286
+      ]
+    ]
+  },
+  {
+    "species": "Centaurea hermannii",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 3439.7,
+    "hull_latlon": [
+      [
+        41.6468,
+        28.0881
+      ],
+      [
+        41.2373,
+        28.1903
+      ],
+      [
+        40.9408,
+        29.2387
+      ],
+      [
+        41.2065,
+        29.2594
+      ]
+    ]
+  },
+  {
+    "species": "Centaurea kilaea",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 1158.2,
+    "hull_latlon": [
+      [
+        41.1528,
+        28.4475
+      ],
+      [
+        41.095,
+        30.7
+      ],
+      [
+        41.2454,
+        29.0117
+      ],
+      [
+        41.2458,
+        29.0053
+      ],
+      [
+        41.2458,
+        29.0047
+      ],
+      [
+        41.2455,
+        29.0019
+      ]
+    ]
+  },
+  {
+    "species": "Aubrieta canescens",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 207795.9,
+    "hull_latlon": [
+      [
+        40.2697,
+        30.0561
+      ],
+      [
+        37.152,
+        31.036
+      ],
+      [
+        36.7422,
+        33.5111
+      ],
+      [
+        37.9335,
+        36.5
+      ],
+      [
+        39.4758,
+        40.1442
+      ],
+      [
+        39.6646,
+        39.3175
+      ],
+      [
+        40.4546,
+        30.1806
+      ]
+    ]
+  },
+  {
+    "species": "Astragalus xylobasis",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 180226.0,
+    "hull_latlon": [
+      [
+        40.1453,
+        29.9769
+      ],
+      [
+        37.7089,
+        37.4305
+      ],
+      [
+        39.8146,
+        39.5202
+      ],
+      [
+        40.3325,
+        39.4132
+      ],
+      [
+        41.4905,
+        33.67
+      ]
+    ]
+  },
+  {
+    "species": "Capoeta baliki",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "LEAST_CONCERN",
+    "eoo_area_km2": 89777.9,
+    "hull_latlon": [
+      [
+        40.0359,
+        29.6062
+      ],
+      [
+        39.6816,
+        30.154
+      ],
+      [
+        39.721,
+        36.9621
+      ],
+      [
+        40.7376,
+        36.1504
+      ],
+      [
+        41.6222,
+        33.8568
+      ],
+      [
+        41.1895,
+        31.9356
+      ],
+      [
+        40.5931,
+        30.3227
+      ],
+      [
+        40.4417,
+        30.0501
+      ]
+    ]
+  },
+  {
+    "species": "Centaurea salonitana",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 577083.7,
+    "hull_latlon": [
+      [
+        41.7052,
+        25.5778
+      ],
+      [
+        41.5237,
+        25.6104
+      ],
+      [
+        36.3833,
+        28.2167
+      ],
+      [
+        41.9703,
+        44.0983
+      ],
+      [
+        42.753,
+        27.753
+      ],
+      [
+        42.767,
+        25.5827
+      ]
+    ]
+  },
+  {
+    "species": "Crocus ancyrensis",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 73482.2,
+    "hull_latlon": [
+      [
+        40.0456,
+        31.1103
+      ],
+      [
+        39.55,
+        31.24
+      ],
+      [
+        38.5372,
+        35.09
+      ],
+      [
+        39.1972,
+        37.0894
+      ],
+      [
+        40.4764,
+        34.4599
+      ],
+      [
+        40.8051,
+        32.1906
+      ],
+      [
+        40.5872,
+        31.2826
+      ]
+    ]
+  },
+  {
+    "species": "Lophiolepis sintenisii",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 27952.6,
+    "hull_latlon": [
+      [
+        39.9114,
+        29.442
+      ],
+      [
+        41.0661,
+        33.9658
+      ],
+      [
+        41.7805,
+        36.1439
+      ],
+      [
+        41.7732,
+        34.3754
+      ],
+      [
+        40.7857,
+        30.7526
+      ]
+    ]
+  },
+  {
+    "species": "Luciobarbus escherichii",
+    "endemism_class": "Regional Sub-Endemic / Euxine-Balkan",
+    "iucn_category": "LEAST_CONCERN",
+    "eoo_area_km2": 113095.2,
+    "hull_latlon": [
+      [
+        40.0359,
+        29.6062
+      ],
+      [
+        39.6793,
+        30.154
+      ],
+      [
+        39.3444,
+        31.3125
+      ],
+      [
+        41.7178,
+        44.7844
+      ],
+      [
+        40.79,
+        30.43
+      ]
+    ]
+  },
+  {
+    "species": "Crocus pulchricolor",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 7861.2,
+    "hull_latlon": [
+      [
+        40.0939,
+        29.1385
+      ],
+      [
+        40.3523,
+        32.9314
+      ],
+      [
+        40.6066,
+        32.2532
+      ],
+      [
+        40.6629,
+        31.849
+      ],
+      [
+        40.5873,
+        31.2813
+      ],
+      [
+        40.1034,
+        29.1726
+      ]
+    ]
+  },
+  {
+    "species": "Darevskia bithynica",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 53872.7,
+    "hull_latlon": [
+      [
+        40.1266,
+        29.1199
+      ],
+      [
+        40.0761,
+        29.1687
+      ],
+      [
+        39.9825,
+        29.3299
+      ],
+      [
+        41.0641,
+        33.7472
+      ],
+      [
+        41.146,
+        34.0675
+      ],
+      [
+        41.6005,
+        35.5939
+      ],
+      [
+        42.0238,
+        35.1433
+      ],
+      [
+        41.7477,
+        32.3848
+      ],
+      [
+        41.1808,
+        29.6055
+      ]
+    ]
+  },
+  {
+    "species": "Convolvulus galaticus",
+    "endemism_class": "Anatolian/Turkish Endemic (80-95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 376462.0,
+    "hull_latlon": [
+      [
+        37.1723,
+        28.3814
+      ],
+      [
+        36.9333,
+        33.2333
+      ],
+      [
+        37.0662,
+        37.3833
+      ],
+      [
+        37.3406,
+        40.8258
+      ],
+      [
+        39.3476,
+        42.0986
+      ],
+      [
+        39.9372,
+        40.6211
+      ],
+      [
+        40.1687,
+        39.697
+      ],
+      [
+        40.8745,
+        35.4465
+      ],
+      [
+        40.3419,
+        31.1654
+      ],
+      [
+        37.1771,
+        28.3834
+      ]
+    ]
+  },
+  {
+    "species": "Grypocoris heinzi",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 11089.5,
+    "hull_latlon": [
+      [
+        41.0956,
+        30.6924
+      ],
+      [
+        40.6542,
+        30.871
+      ],
+      [
+        40.6041,
+        31.2791
+      ],
+      [
+        41.0623,
+        33.74
+      ],
+      [
+        41.302,
+        31.9212
+      ]
+    ]
+  },
+  {
+    "species": "Crocus pestalozzae",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 607.1,
+    "hull_latlon": [
+      [
+        41.3294,
+        28.2441
+      ],
+      [
+        40.9378,
+        29.2465
+      ],
+      [
+        40.9916,
+        29.4331
+      ]
+    ]
+  },
+  {
+    "species": "Crocus olivieri",
+    "endemism_class": "Regional Sub-Endemic / Euxine-Balkan",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 347309.6,
+    "hull_latlon": [
+      [
+        38.55,
+        25.9833
+      ],
+      [
+        38.3414,
+        25.9986
+      ],
+      [
+        36.8099,
+        27.0938
+      ],
+      [
+        36.2034,
+        33.6888
+      ],
+      [
+        40.1765,
+        33.8748
+      ],
+      [
+        40.8833,
+        33.55
+      ],
+      [
+        42.3275,
+        27.7423
+      ]
+    ]
+  },
+  {
+    "species": "Erodium sibthorpianum",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 552.3,
+    "hull_latlon": [
+      [
+        40.0763,
+        29.1685
+      ],
+      [
+        40.151,
+        30.4459
+      ],
+      [
+        40.1769,
+        29.3588
+      ],
+      [
+        40.0859,
+        29.1748
+      ]
+    ]
+  },
+  {
+    "species": "Galanthus plicatus",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "LEAST_CONCERN",
+    "eoo_area_km2": 123524.9,
+    "hull_latlon": [
+      [
+        41.0183,
+        28.9642
+      ],
+      [
+        40.5646,
+        29.2746
+      ],
+      [
+        40.6033,
+        31.2832
+      ],
+      [
+        40.9028,
+        40.1971
+      ],
+      [
+        42.5044,
+        44.4536
+      ],
+      [
+        41.1506,
+        28.9728
+      ]
+    ]
+  },
+  {
+    "species": "Fumana laevis",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 366784.7,
+    "hull_latlon": [
+      [
+        38.2352,
+        25.9539
+      ],
+      [
+        35.9548,
+        27.8668
+      ],
+      [
+        36.5454,
+        35.9207
+      ],
+      [
+        41.2667,
+        32.6833
+      ],
+      [
+        41.27,
+        32.68
+      ],
+      [
+        41.0107,
+        29.3512
+      ],
+      [
+        40.7601,
+        26.8776
+      ],
+      [
+        40.6451,
+        26.7338
+      ],
+      [
+        39.9756,
+        26.1134
+      ]
+    ]
+  },
+  {
+    "species": "Liquidambar orientalis",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "ENDANGERED",
+    "eoo_area_km2": 516551.3,
+    "hull_latlon": [
+      [
+        36.76,
+        27.73
+      ],
+      [
+        36.0677,
+        27.9065
+      ],
+      [
+        36.24,
+        36.11
+      ],
+      [
+        39.1,
+        39.55
+      ],
+      [
+        41.0,
+        39.77
+      ],
+      [
+        41.56,
+        35.9
+      ],
+      [
+        41.15,
+        29.03
+      ],
+      [
+        41.0752,
+        28.8043
+      ],
+      [
+        37.9517,
+        27.8037
+      ]
+    ]
+  },
+  {
+    "species": "Iris haussknechtii",
+    "endemism_class": "Anatolian/Turkish Endemic (80-95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 23715.9,
+    "hull_latlon": [
+      [
+        40.6204,
+        30.9654
+      ],
+      [
+        40.2822,
+        31.2039
+      ],
+      [
+        40.0801,
+        35.2049
+      ],
+      [
+        40.8016,
+        36.309
+      ]
+    ]
+  },
+  {
+    "species": "Ommatotriton nesterovi",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "LEAST_CONCERN",
+    "eoo_area_km2": 27916.4,
+    "hull_latlon": [
+      [
+        40.212,
+        28.8939
+      ],
+      [
+        40.212,
+        28.9022
+      ],
+      [
+        40.5654,
+        31.8402
+      ],
+      [
+        41.6418,
+        36.0669
+      ],
+      [
+        41.6533,
+        36.0753
+      ],
+      [
+        41.2384,
+        31.4769
+      ],
+      [
+        41.0956,
+        30.6924
+      ],
+      [
+        41.0761,
+        30.6487
+      ]
+    ]
+  },
+  {
+    "species": "Echium orientale",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 45.4,
+    "hull_latlon": [
+      [
+        40.6041,
+        31.2791
+      ],
+      [
+        40.6056,
+        31.2871
+      ],
+      [
+        41.0715,
+        33.7463
+      ],
+      [
+        40.61,
+        31.29
+      ]
+    ]
+  },
+  {
+    "species": "Lampetra lanceolata",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "CRITICALLY_ENDANGERED",
+    "eoo_area_km2": 36314.7,
+    "hull_latlon": [
+      [
+        40.7047,
+        30.1864
+      ],
+      [
+        40.51,
+        40.85
+      ],
+      [
+        41.0333,
+        40.5167
+      ],
+      [
+        40.91,
+        30.31
+      ]
+    ]
+  },
+  {
+    "species": "Linum tauricum",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 507457.1,
+    "hull_latlon": [
+      [
+        41.7778,
+        26.0731
+      ],
+      [
+        41.5274,
+        26.1166
+      ],
+      [
+        41.1116,
+        26.2055
+      ],
+      [
+        37.8157,
+        35.1302
+      ],
+      [
+        41.9799,
+        44.556
+      ],
+      [
+        42.8461,
+        44.1555
+      ],
+      [
+        42.8604,
+        44.1479
+      ],
+      [
+        42.385,
+        27.7061
+      ]
+    ]
+  },
+  {
+    "species": "Oxynoemacheilus banarescui",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NEAR_THREATENED",
+    "eoo_area_km2": 32044.6,
+    "hull_latlon": [
+      [
+        41.0872,
+        32.023
+      ],
+      [
+        40.492,
+        35.591
+      ],
+      [
+        40.758,
+        36.328
+      ],
+      [
+        42.04,
+        34.42
+      ],
+      [
+        41.39,
+        32.34
+      ]
+    ]
+  },
+  {
+    "species": "Lissotriton kosswigi",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "VULNERABLE",
+    "eoo_area_km2": 8084.3,
+    "hull_latlon": [
+      [
+        41.0162,
+        29.3704
+      ],
+      [
+        40.4403,
+        30.0455
+      ],
+      [
+        40.6162,
+        31.556
+      ],
+      [
+        41.0956,
+        30.6924
+      ]
+    ]
+  },
+  {
+    "species": "Lacerta diplochondrodes",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 362157.9,
+    "hull_latlon": [
+      [
+        40.9267,
+        25.6096
+      ],
+      [
+        39.1936,
+        25.8579
+      ],
+      [
+        38.2008,
+        26.0189
+      ],
+      [
+        36.7254,
+        26.9577
+      ],
+      [
+        35.949,
+        27.7268
+      ],
+      [
+        35.9436,
+        27.7868
+      ],
+      [
+        36.4424,
+        30.232
+      ],
+      [
+        39.8172,
+        32.9886
+      ],
+      [
+        41.4263,
+        33.7691
+      ],
+      [
+        42.7576,
+        27.6763
+      ],
+      [
+        42.6711,
+        26.3201
+      ],
+      [
+        42.5028,
+        25.6168
+      ]
+    ]
+  },
+  {
+    "species": "Oxynoemacheilus simavicus",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "CRITICALLY_ENDANGERED",
+    "eoo_area_km2": 36900.0,
+    "hull_latlon": [
+      [
+        39.782,
+        27.596
+      ],
+      [
+        39.609,
+        28.751
+      ],
+      [
+        39.555,
+        31.7583
+      ],
+      [
+        40.483,
+        32.653
+      ],
+      [
+        40.7811,
+        31.277
+      ],
+      [
+        40.596,
+        30.323
+      ],
+      [
+        40.05,
+        27.962
+      ],
+      [
+        40.0,
+        27.828
+      ]
+    ]
+  },
+  {
+    "species": "Polyommatus cornelia",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 554467.1,
+    "hull_latlon": [
+      [
+        40.1355,
+        29.0536
+      ],
+      [
+        37.6999,
+        29.2113
+      ],
+      [
+        36.5174,
+        29.7355
+      ],
+      [
+        36.26,
+        33.528
+      ],
+      [
+        36.2447,
+        36.162
+      ],
+      [
+        37.4356,
+        43.1349
+      ],
+      [
+        37.532,
+        43.5852
+      ],
+      [
+        37.7168,
+        44.0355
+      ],
+      [
+        40.9496,
+        41.3694
+      ],
+      [
+        40.959,
+        34.1285
+      ],
+      [
+        40.8741,
+        32.7029
+      ],
+      [
+        40.7763,
+        31.6368
+      ]
+    ]
+  },
+  {
+    "species": "Salvia hypargeia",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 149804.6,
+    "hull_latlon": [
+      [
+        37.8579,
+        32.1174
+      ],
+      [
+        36.9927,
+        33.3023
+      ],
+      [
+        36.9743,
+        33.7382
+      ],
+      [
+        37.1506,
+        34.7432
+      ],
+      [
+        37.4806,
+        36.1982
+      ],
+      [
+        38.5723,
+        37.7349
+      ],
+      [
+        38.7228,
+        37.6944
+      ],
+      [
+        41.248,
+        33.8992
+      ],
+      [
+        41.27,
+        32.68
+      ],
+      [
+        40.9184,
+        32.5693
+      ],
+      [
+        40.0282,
+        32.3459
+      ]
+    ]
+  },
+  {
+    "species": "Salmo abanticus",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "VULNERABLE",
+    "eoo_area_km2": 1367.7,
+    "hull_latlon": [
+      [
+        40.6752,
+        29.8121
+      ],
+      [
+        40.6109,
+        31.2762
+      ],
+      [
+        40.7398,
+        31.3918
+      ],
+      [
+        40.791,
+        31.2517
+      ]
+    ]
+  },
+  {
+    "species": "Salvia cadmica",
+    "endemism_class": "Anatolian/Turkish Endemic (80-95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 31295.7,
+    "hull_latlon": [
+      [
+        40.5007,
+        30.485
+      ],
+      [
+        37.68,
+        31.31
+      ],
+      [
+        39.6709,
+        32.8951
+      ],
+      [
+        39.8823,
+        32.8023
+      ]
+    ]
+  },
+  {
+    "species": "Taeniopetalum obtusifolium",
+    "endemism_class": "Regional Sub-Endemic / Euxine-Balkan",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 4107.9,
+    "hull_latlon": [
+      [
+        42.4117,
+        27.7021
+      ],
+      [
+        42.358,
+        27.7146
+      ],
+      [
+        42.2566,
+        27.7492
+      ],
+      [
+        42.256,
+        27.7495
+      ],
+      [
+        41.2333,
+        29.1333
+      ],
+      [
+        41.1403,
+        29.8333
+      ]
+    ]
+  },
+  {
+    "species": "Phedimus obtusifolius",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 25417.0,
+    "hull_latlon": [
+      [
+        40.8397,
+        29.516
+      ],
+      [
+        40.8388,
+        29.5162
+      ],
+      [
+        39.569,
+        37.3173
+      ],
+      [
+        40.8506,
+        33.6276
+      ]
+    ]
+  },
+  {
+    "species": "Squalius pursakensis",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "LEAST_CONCERN",
+    "eoo_area_km2": 17425.6,
+    "hull_latlon": [
+      [
+        40.4417,
+        30.0501
+      ],
+      [
+        39.6793,
+        30.154
+      ],
+      [
+        39.5573,
+        31.7628
+      ],
+      [
+        40.31,
+        32.47
+      ],
+      [
+        40.3163,
+        32.468
+      ],
+      [
+        40.6342,
+        30.3358
+      ]
+    ]
+  },
+  {
+    "species": "Scutellaria orientalis",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 1089929.0,
+    "hull_latlon": [
+      [
+        42.6978,
+        26.2981
+      ],
+      [
+        37.7333,
+        26.6167
+      ],
+      [
+        36.563,
+        29.63
+      ],
+      [
+        35.918,
+        37.0679
+      ],
+      [
+        37.4636,
+        44.7022
+      ],
+      [
+        40.5667,
+        44.9833
+      ],
+      [
+        40.7323,
+        44.9954
+      ],
+      [
+        41.6521,
+        44.8419
+      ],
+      [
+        41.6941,
+        44.8337
+      ],
+      [
+        42.7174,
+        44.5727
+      ],
+      [
+        42.8817,
+        44.3264
+      ],
+      [
+        42.9031,
+        44.1669
+      ]
+    ]
+  },
+  {
+    "species": "Trifolium pannonicum",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 386765.7,
+    "hull_latlon": [
+      [
+        40.0521,
+        29.1419
+      ],
+      [
+        37.1333,
+        38.7667
+      ],
+      [
+        37.3081,
+        44.2594
+      ],
+      [
+        40.3381,
+        42.6022
+      ],
+      [
+        40.9581,
+        41.1424
+      ],
+      [
+        41.4905,
+        33.67
+      ]
+    ]
+  },
+  {
+    "species": "Seseli resinosum",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 2012.4,
+    "hull_latlon": [
+      [
+        41.2667,
+        32.6167
+      ],
+      [
+        41.4905,
+        33.67
+      ],
+      [
+        41.8055,
+        33.7104
+      ],
+      [
+        41.9,
+        33.72
+      ]
+    ]
+  },
+  {
+    "species": "Triturus anatolicus",
+    "endemism_class": "Anatolian/Turkish Endemic (80-95% TR)",
+    "iucn_category": "LEAST_CONCERN",
+    "eoo_area_km2": 22857.1,
+    "hull_latlon": [
+      [
+        41.0593,
+        29.168
+      ],
+      [
+        40.6007,
+        31.2514
+      ],
+      [
+        40.6157,
+        31.5948
+      ],
+      [
+        41.6422,
+        36.0867
+      ],
+      [
+        41.6573,
+        36.0815
+      ]
+    ]
+  },
+  {
+    "species": "Verbascum bithynicum",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 35228.3,
+    "hull_latlon": [
+      [
+        41.1606,
+        29.0417
+      ],
+      [
+        40.1833,
+        29.2167
+      ],
+      [
+        40.3824,
+        32.0274
+      ],
+      [
+        41.4905,
+        33.67
+      ]
+    ]
+  },
+  {
+    "species": "Verbascum tossiense",
+    "endemism_class": "Strict Turkish Endemic (>=95% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 28559.7,
+    "hull_latlon": [
+      [
+        40.1453,
+        29.9769
+      ],
+      [
+        39.7957,
+        32.6169
+      ],
+      [
+        41.0097,
+        34.0369
+      ],
+      [
+        41.0172,
+        34.0375
+      ],
+      [
+        41.4905,
+        33.67
+      ]
+    ]
+  },
+  {
+    "species": "Vipera",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 957079.9,
+    "hull_latlon": [
+      [
+        37.0306,
+        25.5015
+      ],
+      [
+        36.8175,
+        25.5132
+      ],
+      [
+        36.4339,
+        29.859
+      ],
+      [
+        36.8069,
+        32.1715
+      ],
+      [
+        40.0464,
+        44.8754
+      ],
+      [
+        40.6388,
+        44.9922
+      ],
+      [
+        42.7826,
+        44.7965
+      ],
+      [
+        42.9863,
+        42.9825
+      ],
+      [
+        42.9892,
+        25.6169
+      ],
+      [
+        41.9127,
+        25.5469
+      ],
+      [
+        41.6518,
+        25.5324
+      ]
+    ]
+  },
+  {
+    "species": "Verbascum bugulifolium",
+    "endemism_class": "Regional/iNat-Flagged Endemic (<80% TR)",
+    "iucn_category": "NOT_EVALUATED",
+    "eoo_area_km2": 6593.2,
+    "hull_latlon": [
+      [
+        42.1694,
+        27.8453
+      ],
+      [
+        41.4438,
+        28.0415
+      ],
+      [
+        40.5593,
+        29.0055
+      ],
+      [
+        40.8595,
+        29.1218
+      ],
+      [
+        41.0365,
+        29.182
+      ],
+      [
+        41.1658,
+        29.0406
+      ]
+    ]
+  }
+]

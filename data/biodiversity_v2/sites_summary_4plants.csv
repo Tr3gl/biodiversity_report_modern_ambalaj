@@ -1,0 +1,5 @@
+﻿site,label,bioregion,dkmp_endemic_flora,dkmp_endemic_label,gbif_records_50km_2000_2026,gbif_records_15km_2000_2026,gbif_records_5km_2000_2026,pct_records_within_5km,unique_datasets_50km,unique_observers_50km_capped500,unique_observers_15km_capped500,iucn_raw_CR,iucn_raw_EN,iucn_raw_VU,iucn_raw_NT,iucn_clean_CR,iucn_clean_EN,iucn_clean_VU,iucn_clean_NT,iucn_clean_species_50km,iucn_clean_species_15km,iucn_species_with_exact_coord,inat_introduced_rg_15km,griis_ias_rg_15km,inat_introduced_rg_50km,griis_ias_rg_50km
+Sakarya_Arifiye,Sakarya / Arifiye,Euro-Siberian (Euxine),80,72-88 (5.44%),50125,9904,2208,4.4,36,500,296,8,95,738,410,8,90,711,391,45,14,11,29,16,64,34
+Corlu_Ergene,Corlu / Ulas (Ergene),Euro-Siberian (Thrace),11,11 (~1.0%),21963,1111,25,0.11,30,484,63,0,8,595,135,0,6,588,134,27,6,6,10,2,48,27
+Eskisehir_OSB,Eskisehir (75. Yil OSB),Irano-Turanian,221,221 (16.1%),24380,6631,148,0.61,39,338,163,5,101,274,407,5,101,274,407,26,13,7,36,20,40,20
+Manisa_OSB,Manisa (Manisa OSB),Mediterranean,124,124 (Spil 78-120+),100303,2201,237,0.24,58,500,173,2,9,815,3883,0,6,701,3340,43,6,14,21,9,87,44

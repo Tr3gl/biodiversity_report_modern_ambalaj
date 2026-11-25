@@ -1,0 +1,31 @@
+﻿species,group,status,inat_taxon_id,has_iucn_range_polygon,Sakarya_Arifiye,Corlu_Ergene,Eskisehir_OSB,Manisa_OSB
+Lissotriton kosswigi,Amphibia,Strict TR Endemic (VU),120739.0,True,IN_RANGE_0KM,OUTSIDE,OUTSIDE,OUTSIDE
+Ommatotriton nesterovi,Amphibia,Strict TR Endemic (LC),555263.0,True,IN_RANGE_0KM,OUTSIDE,IN_RANGE_0KM,OUTSIDE
+Triturus anatolicus,Amphibia,Anatolian Endemic (LC),517457.0,True,IN_RANGE_0KM,OUTSIDE,OUTSIDE,OUTSIDE
+Darevskia bithynica,Reptilia,Strict TR Endemic,539596.0,True,IN_RANGE_15KM,OUTSIDE,OUTSIDE,OUTSIDE
+Anatololacerta anatolica,Reptilia,Anatolian Endemic (LC),73601.0,True,OUTSIDE,OUTSIDE,IN_RANGE_0KM,IN_RANGE_0KM
+Testudo graeca,Reptilia,Threatened (VU),40023.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Emys orbicularis,Reptilia,Threatened (NT),39867.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Lampetra lanceolata,Petromyzonti,Strict TR Endemic (CR),445559.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Oxynoemacheilus simavicus,Actinopterygii,Strict TR Endemic (CR),108108.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Alburnus escherichii,Actinopterygii,Strict TR Endemic (LC),445619.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Squalius pursakensis,Actinopterygii,Strict TR Endemic (LC),446516.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Capoeta baliki,Actinopterygii,Strict TR Endemic (LC),,False,,,,
+Salmo abanticus,Actinopterygii,Strict TR Endemic (VU),430027.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Chondrostoma holmwoodii,Actinopterygii,Strict TR Endemic (VU),97703.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Anguilla anguilla,Actinopterygii,Threatened (CR),94105.0,True,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM
+Unio crassus,Bivalvia,Threatened (EN),114771.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Lutra lutra,Mammalia,Threatened (NT),41850.0,True,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM
+Spermophilus citellus,Mammalia,Threatened (EN),46037.0,True,OUTSIDE,IN_RANGE_0KM,OUTSIDE,OUTSIDE
+Spermophilus xanthoprymnus,Mammalia,Anatolian (NT),46041.0,True,OUTSIDE,OUTSIDE,IN_RANGE_0KM,OUTSIDE
+Aquila heliaca,Aves,Threatened (VU),5071.0,True,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM
+Neophron percnopterus,Aves,Threatened (EN),5361.0,True,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM
+Oxyura leucocephala,Aves,Threatened (EN),7081.0,True,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM
+Pelecanus crispus,Aves,Threatened (NT),4333.0,True,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM,IN_RANGE_0KM
+Aythya ferina,Aves,Threatened (VU),7045.0,True,OUTSIDE,OUTSIDE,OUTSIDE,OUTSIDE
+Verbascum bithynicum,Plantae,Strict TR Endemic,512338.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Lophiolepis baytopae,Plantae,Strict TR Endemic (Thrace),,False,,,,
+Centaurea hermannii,Plantae,Strict TR Endemic (Thrace),521939.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Centaurea kilaea,Plantae,Strict TR Endemic (Black Sea),521762.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Galanthus plicatus,Plantae,CITES Geophyte,57517.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON
+Tulipa orphanidea,Plantae,Aegean/Spil Geophyte,344746.0,False,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON,NO_IUCN_POLYGON

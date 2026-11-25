@@ -1,0 +1,27 @@
+﻿species,gbif_accepted,status,iucn,expected_basin,TR_total,TR_2000_2026,Sakarya_Arifiye,Corlu_Ergene,Eskisehir_OSB,Manisa_OSB
+Lampetra lanceolata,Lampetra lanceolata,Strict TR Endemic,CR,Lower Sakarya / Black Sea,23,3,"2 (15km:0, min 16.4km, 2006)",-,-,-
+Oxynoemacheilus simavicus,Oxynoemacheilus simavicus,Strict TR Endemic,CR,Sakarya / Simav / Susurluk,213,152,"6 (15km:6, min 14.0km, 2006)",-,"5 (15km:0, min 43.3km, 2006)",-
+Oxynoemacheilus banarescui,Oxynoemacheilus banarescui,Strict TR Endemic,NT,Western Black Sea / Sakarya,71,55,-,-,-,-
+Oxynoemacheilus theophilii,Oxynoemacheilus theophilii,Aegean/W.Anatolia,LC,Gediz / Bakircay,37,30,-,-,-,-
+Alburnus escherichii,Alburnus escherichii,Strict TR Endemic,LC,Sakarya / NW Anatolia,180,90,"47 (15km:40, min 9.7km, 2010)",-,"7 (15km:1, min 10.9km, 2022)",-
+Alburnus istanbulensis,Alburnus istanbulensis,Regional Endemic,LC,Thrace / Marmara / Ergene,77,62,"6 (15km:0, min 17.8km, 2006)",-,-,-
+Alburnus battalgilae,Alburnus battalgilae,Strict TR Endemic,VU,Gediz / W. Anatolia,56,55,-,-,-,"16 (15km:0, min 27.7km, 2007)"
+Squalius pursakensis,Squalius pursakensis,Strict TR Endemic,LC,Sakarya / Porsuk,57,56,"15 (15km:14, min 9.7km, 2010)",-,"17 (15km:0, min 43.4km, 2006)",-
+Squalius fellowesii,Squalius fellowesii,Strict TR Endemic,LC,Aegean / Gediz,167,162,-,-,-,"5 (15km:0, min 27.7km, 2007)"
+Capoeta baliki,Capoeta baliki,Strict TR Endemic,LC,Sakarya / NW Anatolia,90,90,"2 (15km:1, min 14.4km, 2010)",-,"1 (15km:0, min 43.3km, 2006)",-
+Capoeta bergamae,Capoeta bergamae,Strict TR Endemic,NT,Gediz / Bakircay,50,42,-,-,-,-
+Chondrostoma holmwoodii,Chondrostoma holmwoodii,Strict TR Endemic,VU,Gediz / Bakircay,37,12,-,-,-,PRE-2000 ONLY (4)
+Chondrostoma angorense,Chondrostoma angorense,Strict TR Endemic,LC,Sakarya / Kizilirmak,13,12,"2 (15km:1, min 9.7km, 2010)",-,"7 (15km:0, min 43.4km, 2006)",-
+Salmo abanticus,Salmo abanticus,Strict TR Endemic,VU,Lake Abant / Sakarya upper,8,8,"1 (15km:0, min 48.1km, 2020)",-,-,-
+Cobitis simplicispina,Cobitis simplicispina,Strict TR Endemic,LC,Sakarya / Central Anatolia,112,101,-,-,"2 (15km:0, min 31.3km, 2010)",-
+Cobitis fahirae,Cobitis fahirae,Strict TR Endemic,LC,NW Anatolia / Gediz,130,108,-,-,-,"2 (15km:0, min 17.1km, 2011)"
+Gobio sakaryaensis,Gobio sakaryaensis,Strict TR Endemic,LC,Sakarya Basin,23,21,-,-,"9 (15km:0, min 43.4km, 2006)",-
+Seminemacheilus lendlii,Seminemacheilus lendlii,Strict TR Endemic,VU,Sakarya / Central Anatolia,47,35,-,-,-,-
+Luciobarbus escherichii,Luciobarbus escherichii,Euxine-Anatolian,LC,Sakarya / NW Anatolia,28,24,"6 (15km:5, min 14.4km, 2010)",-,"8 (15km:0, min 43.4km, 2006)",-
+Barbus pergamonensis,Barbus pergamonensis,Aegean Endemic,LC,Gediz / Bakircay,109,94,-,-,-,-
+Anguilla anguilla,Anguilla anguilla,Catadromous Native,CR,All coastal basins,48,17,-,-,-,PRE-2000 ONLY (2)
+Cyprinus carpio,Cyprinus carpio,Native/Introduced,VU,All basins,88,39,-,-,-,"7 (15km:7, min 12.8km, 2017)"
+Carassius gibelio,Carassius gibelio,Invasive (GRIIS),LC,All basins,8,8,-,-,"1 (15km:1, min 9.9km, 2022)",-
+Pseudorasbora parva,Pseudorasbora parva,Invasive (GRIIS),LC,All basins,29,16,-,-,-,-
+Gambusia holbrooki,Gambusia holbrooki,Invasive (GRIIS),LC,All basins,98,83,-,-,-,"1 (15km:1, min 14.0km, 2022)"
+Lepomis gibbosus,Lepomis gibbosus,Invasive (GRIIS),LC,Thrace / NW Anatolia,19,13,"2 (15km:0, min 15.1km, 2026)","3 (15km:0, min 27.9km, 2021)",-,-
