@@ -22,3 +22,12 @@ venv/
 .env
 .DS_Store
 Thumbs.db
+
+# Legacy unrelated project scripts & CSVs
+scripts/generate_docx_report.py
+scripts/generate_risk_matrix.py
+scripts/generate_spatial_figures.py
+scripts/process_biodiversity.py
+data/risk_matrix.csv
+data/priority_receptors_table.csv
+data/western_euxine_master_species.csv
